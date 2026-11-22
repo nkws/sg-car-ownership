@@ -2,6 +2,934 @@
   "version": 1,
   "briefs": [
     {
+      "date": "2026-11-23",
+      "summary": "The AI trade broke. Nvidia beat and guided to ~US$130bn, yet fell 23% on the week on doubled receivables, a lower margin guide and an SEC look; the record US$81bn Anthropic IPO opened at 111.50 and faded to ~89. The Nasdaq fell 10%, the S&P 8.6% into a correction, and VIX hit 36. The rout reached Singapore: the STI fell 4.9% to 4,975, banks dropped 5–7% and Keppel hit a 52-week low on the data-centre angle. Bonds rallied despite a ~95%-priced December Fed hike. Brent fell a third week to ~US$90 and Asian LNG dropped to US$27.55, the first relief for SG's Q1 power tariff. Cat B COE eased to S$125,600.",
+      "quiet": [
+        "Macro (SG): no MAS action, and the October CPI and MTI's Q3 final GDP/2027 forecast releases could not be verified this run. USD/SGD 1.2882 (1.2867 last week)."
+      ],
+      "sections": [
+        {
+          "theme": "AI & tech",
+          "region": "Global",
+          "headline": "AI trade breaks: Nvidia beats and guides to ~US$130bn but falls 23% on the week, the Anthropic IPO prices big then fades, and the Nasdaq loses 10% in five days",
+          "what_happened": [
+            {
+              "text": "Nvidia Q3 FY27 (17 Nov): revenue US$115.8bn (+103%), data centre US$107.6bn, gross margin 74.8%; Q4 guide ~US$130bn with gross margin 71–72% (Vera Rubin mix, extra week). Raised its FY28 growth view to 75% from 70%. Stock rose after hours, then closed 150.96 on 18 Nov and 125.53 on 20 Nov (−14% Friday, −23% on the week).",
+              "source": "https://www.forbes.com/sites/jimosman/2026/11/22/nvidia-stock-has-a-cockroach-problem-what-comes-next-could-be-worse/"
+            },
+            {
+              "text": "Balance-sheet flags: receivables up to ~US$81bn from US$38.5bn, inventory to US$39.7bn from US$21.4bn; three customers 14%/11%/11% of revenue. Interim CEO Kress said Nvidia will be 'more selective' on customer financing. Reuters reports the SEC is examining potential accounting issues (no finding). Interim leadership rejected calls to reinstate Huang.",
+              "source": "https://www.forbes.com/sites/jimosman/2026/11/22/nvidia-stock-has-a-cockroach-problem-what-comes-next-could-be-worse/"
+            },
+            {
+              "text": "Nvidia slipped on strong results as succession and China/export-control risks weighed; a new board committee on national security and export controls was created.",
+              "source": "https://www.fool.com/coverage/stock-market-today/2026/11/18/stock-market-today-nov-18-nvidia-slips-on-strong-results-as-succession-and-china-business-risks-weigh/"
+            },
+            {
+              "text": "Anthropic IPO (ANT): upsized to 980m shares, priced US$83 (above the US$70–78 range), raising US$81.3bn at a US$1.41tn valuation — the largest IPO on record. Opened 111.50 on 19 Nov, closed ~97, then fell ~9% to ~89 on 20 Nov. 'The dam seemed to break once the big event was behind us' (Sosnick, IBKR).",
+              "source": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-plunge-131303598.html"
+            },
+            {
+              "text": "Week: Nasdaq −10%, S&P 500 −8.6% (7 straight down days, now in correction), SOXX −11% Friday; Micron, Broadcom, Marvell down double digits; Taiwan's index had its worst week since Oct 1997. SpaceX raised the yield on its US$32bn debt sale to 8.3%. Trump threatened a 'tremendous tax' on US firms building data centres abroad.",
+              "source": "https://fortune.com/2026/11/20/sp-500-correction-panic-selling-ai-selloff-nasdaq-2026-gains-bnp-paribas/"
+            }
+          ],
+          "first_order": "Last week the damage was one name and governance; this week it is the whole AI complex and the funding chain. The numbers were strong, so the sell-off is about the quality and financing of that growth (receivables, vendor financing, customer concentration) and a crowded trade unwinding after the Anthropic supply event — not a demand miss. No hyperscaler cut capex this week; the market is pricing that risk before it shows up in guidance.",
+          "second_order": [
+            {
+              "sector": "AI neoclouds / credit (CoreWeave, Nebius)",
+              "effect": "Nvidia being 'more selective' on financing plus SpaceX paying 8.3% on debt raises the cost of capital for leveraged GPU buyers; weaker borrowers may slow orders or pay more for compute.",
+              "direction": "down"
+            },
+            {
+              "sector": "SG data-centre power and REITs (Keppel, Sembcorp, DC REITs)",
+              "effect": "A proposed US tax on overseas data-centre builds and a funding pullback both hit the demand story behind regional DC power contracts; Keppel fell to a 52-week low (8.85).",
+              "direction": "down"
+            },
+            {
+              "sector": "Memory / Asian supply chain (Taiwan, Korea)",
+              "effect": "Micron, SanDisk, Seagate −12–16% and Taiwan's worst week since 1997: the AI capex chain is where the selling concentrates, and Asian indices carry it into SGX via flows.",
+              "direction": "down"
+            },
+            {
+              "sector": "AI users (software, enterprises)",
+              "effect": "If lab valuations reset and GPU-hour prices fall, compute gets cheaper for buyers; a medium-term positive that the market is not pricing yet.",
+              "direction": "up"
+            }
+          ],
+          "lean": "bearish",
+          "strength": "moderate",
+          "evidence": [
+            "SMH −17.8% on the week to 400.06, just above its 20-day low of 396.85; NVDA 125.53 is a new 52-week low.",
+            "Nvidia receivables roughly doubled to ~US$81bn and inventory nearly doubled in one quarter (10-Q figures via Forbes).",
+            "Q4 gross-margin guide 71–72% vs 74.8% reported.",
+            "Anthropic traded from 111.50 open to ~89 in two sessions — supply-driven fade.",
+            "VIX 35.89, first close above 30 since March."
+          ],
+          "consensus": [
+            "Many strategists call it a pullback in a bull market (Payne Capital) and 'very oversold' (Deutsche Bank); only 5 of 15 corrections since 1983 became bear markets.",
+            "Bears (Forbes author is a self-declared short) argue more 'cockroaches' in AI financing will surface.",
+            "Street expects hyperscaler 2027 capex to keep rising; no evidence yet either way this week."
+          ],
+          "levels": [
+            {
+              "name": "VanEck Semiconductor ETF",
+              "ticker": "SMH",
+              "last": 400.06,
+              "support": 396.85,
+              "resistance": 571.0,
+              "low_52w": 314.07,
+              "high_52w": 671.83,
+              "your_band": null
+            },
+            {
+              "name": "Nvidia",
+              "ticker": "NVDA",
+              "last": 125.53,
+              "support": 124.5,
+              "resistance": 219.99,
+              "low_52w": 124.5,
+              "high_52w": 243.37,
+              "your_band": null
+            },
+            {
+              "name": "AMD",
+              "ticker": "AMD",
+              "last": 424.39,
+              "support": 402.1,
+              "resistance": 594.0,
+              "low_52w": 188.22,
+              "high_52w": 658.52,
+              "your_band": null
+            },
+            {
+              "name": "PHLX Semiconductor Index",
+              "ticker": "^SOX",
+              "last": 8408.59,
+              "support": 8342.21,
+              "resistance": 11731.3,
+              "low_52w": 6160.05,
+              "high_52w": 14655.29,
+              "your_band": null
+            },
+            {
+              "name": "Invesco QQQ",
+              "ticker": "QQQ",
+              "last": 608.45,
+              "support": 606.23,
+              "resistance": 726.14,
+              "low_52w": 554.41,
+              "high_52w": 762.86,
+              "your_band": null
+            },
+            {
+              "name": "Microsoft",
+              "ticker": "MSFT",
+              "last": 484.52,
+              "support": 481.03,
+              "resistance": 558.07,
+              "low_52w": 347.87,
+              "high_52w": 558.07,
+              "your_band": null
+            },
+            {
+              "name": "Alphabet",
+              "ticker": "GOOGL",
+              "last": 265.29,
+              "support": 264.22,
+              "resistance": 326.41,
+              "low_52w": 264.22,
+              "high_52w": 408.1,
+              "your_band": null
+            },
+            {
+              "name": "Broadcom",
+              "ticker": "AVGO",
+              "last": 304.41,
+              "support": 289.77,
+              "resistance": 369.82,
+              "low_52w": 288.98,
+              "high_52w": 493.32,
+              "your_band": null
+            }
+          ],
+          "flip_if": "Toward mixed if SMH holds 396.85 and reclaims ~460 (the 16–18 Nov closes), and a hyperscaler reaffirms or raises 2027 capex. Stronger bearish if SMH closes below 396.85, the SEC opens a formal Nvidia inquiry, a hyperscaler trims capex, or ANT breaks its US$83 IPO price.",
+          "benchmark": {
+            "name": "VanEck Semiconductor ETF",
+            "ticker": "SMH",
+            "price_at_publish": 400.06
+          },
+          "check_on": "2027-02-22",
+          "result": null
+        },
+        {
+          "theme": "SG equities",
+          "region": "SG",
+          "headline": "STI falls 4.9% in a week to 4,975, breaking last week's 5,139 floor; banks drop 5–7% and CLAR makes a new 52-week low",
+          "what_happened": [
+            {
+              "text": "STI fell for five straight sessions to 5,054.89 by Wed 18 Nov, with all seven REIT constituents down and Mapletree Industrial −4.05%.",
+              "source": "https://longbridge.com/news/305949255"
+            },
+            {
+              "text": "STI −1.43% to 5,109.13 on Tue 17 Nov as all three banks slid.",
+              "source": "https://longbridge.com/news/305798557"
+            },
+            {
+              "text": "Friday's global AI rout (Nasdaq −5.3%, Taiwan −5.65%, Nikkei/Kospi ~−5%) took the STI to 4,975.17 on 20 Nov (week −4.9%).",
+              "source": "https://fortune.com/2026/11/20/sp-500-correction-panic-selling-ai-selloff-nasdaq-2026-gains-bnp-paribas/"
+            },
+            {
+              "text": "Watchlist closes 20 Nov (SGX price data): DBS 66.11 (−5.4% w/w), OCBC 26.54 (−7.0%), UOB 35.42 (−6.2%), SGX 19.42 (−6.1%), CICT 2.30 (−1.3%), CLAR 2.12 (−4.1%, 52-week low), PLife REIT 3.92 (−2.0%).",
+              "source": "https://finance.yahoo.com/quote/%5ESTI/"
+            }
+          ],
+          "first_order": "The STI was dragged by global de-risking more than local news: banks carried the index down as foreign money left Asia, while CICT held up best. The rate impulse reversed (US 10-year down to 4.91%), yet REITs still fell, which says this is a liquidity sell-off, not a rates one.",
+          "second_order": [
+            {
+              "sector": "SG banks' wealth fees",
+              "effect": "A sharp risk-off week typically cuts wealth-management and trading volumes in the quarter; the December Fed hike (~95% priced) supports NIMs on the other side.",
+              "direction": "mixed"
+            },
+            {
+              "sector": "SGX (exchange)",
+              "effect": "Volatility lifts trading volumes, but the stock fell 6.1% with the market; derivatives activity is the offset to watch.",
+              "direction": "mixed"
+            },
+            {
+              "sector": "S-REITs",
+              "effect": "If the 10-year keeps falling on a growth scare, REIT funding costs ease — the bounce candidate once forced selling stops; CLAR's 52-week low shows that has not started.",
+              "direction": "mixed"
+            }
+          ],
+          "lean": "bearish",
+          "strength": "moderate",
+          "evidence": [
+            "STI 4,975.17 closed below last week's flip level 5,138.75 and the 20-day low; 52-week low 4,459.83.",
+            "ES3 5.054 at its 20-day low (5.051).",
+            "CLAR 2.12 broke the 2.14 52-week low named last week.",
+            "Watchlist still well above Norman's bands: DBS 66 vs 38–42, OCBC 26.5 vs 17–18.5, UOB 35.4 vs 31–33, STI ETF 5.05 vs 4.00–4.20; CICT 2.30 is 0.05 above the top of its 2.10–2.25 band; PLife 3.92 is 0.02 above its 3.70–3.90 band."
+          ],
+          "consensus": [
+            "Local brokers frame SG as a defensive, dividend market that outperforms in global sell-offs; this week it did fall less than the Nasdaq but not less than the S&P.",
+            "Banks seen as beneficiaries of 'higher for longer' rates."
+          ],
+          "levels": [
+            {
+              "name": "Straits Times Index",
+              "ticker": "^STI",
+              "last": 4975.17,
+              "support": 4968.03,
+              "resistance": 5439.5,
+              "low_52w": 4459.83,
+              "high_52w": 5828.5,
+              "your_band": null
+            },
+            {
+              "name": "SPDR STI ETF",
+              "ticker": "ES3",
+              "last": 5.054,
+              "support": 5.051,
+              "resistance": 5.512,
+              "low_52w": 4.388,
+              "high_52w": 5.92,
+              "your_band": "4.00–4.20"
+            },
+            {
+              "name": "DBS",
+              "ticker": "D05",
+              "last": 66.11,
+              "support": 65.9,
+              "resistance": 74.09,
+              "low_52w": 50.26,
+              "high_52w": 78.15,
+              "your_band": "38–42"
+            },
+            {
+              "name": "OCBC",
+              "ticker": "O39",
+              "last": 26.54,
+              "support": 26.38,
+              "resistance": 29.7,
+              "low_52w": 17.28,
+              "high_52w": 32.57,
+              "your_band": "17.00–18.50"
+            },
+            {
+              "name": "UOB",
+              "ticker": "U11",
+              "last": 35.42,
+              "support": 35.25,
+              "resistance": 42.04,
+              "low_52w": 32.38,
+              "high_52w": 44.2,
+              "your_band": "31–33"
+            },
+            {
+              "name": "CapitaLand Integrated Commercial Trust",
+              "ticker": "C38U",
+              "last": 2.3,
+              "support": 2.24,
+              "resistance": 2.42,
+              "low_52w": 2.19,
+              "high_52w": 2.51,
+              "your_band": "2.10–2.25"
+            },
+            {
+              "name": "CapitaLand Ascendas REIT",
+              "ticker": "A17U",
+              "last": 2.12,
+              "support": 2.12,
+              "resistance": 2.33,
+              "low_52w": 2.12,
+              "high_52w": 2.76,
+              "your_band": "2.50–2.60"
+            },
+            {
+              "name": "Parkway Life REIT",
+              "ticker": "C2PU",
+              "last": 3.92,
+              "support": 3.91,
+              "resistance": 4.11,
+              "low_52w": 3.81,
+              "high_52w": 4.31,
+              "your_band": "3.70–3.90"
+            },
+            {
+              "name": "SGX",
+              "ticker": "S68",
+              "last": 19.42,
+              "support": 19.21,
+              "resistance": 21.06,
+              "low_52w": 15.77,
+              "high_52w": 25.25,
+              "your_band": "15.50–17.00"
+            }
+          ],
+          "flip_if": "Toward mixed if the STI recovers 5,139 and the Nasdaq stabilises. Stronger bearish if the STI closes below ~4,968 (20-day low) and keeps going, or banks break their 20-day lows (DBS 65.90, OCBC 26.38, UOB 35.25).",
+          "benchmark": {
+            "name": "SPDR STI ETF",
+            "ticker": "ES3",
+            "price_at_publish": 5.054
+          },
+          "check_on": "2027-02-22",
+          "result": null
+        },
+        {
+          "theme": "COE & cars",
+          "region": "SG",
+          "headline": "Most premiums ease in the 18 Nov round: Cat A −S$8,901 to S$130,100 from its record, Cat B −S$6,734 to S$125,600; Cat B bids/quota falls to 1.12x",
+          "what_happened": [
+            {
+              "text": "18 Nov (2nd Nov round): Cat A S$130,100 (−6.4%), Cat B S$125,600 (−5.1%), Cat C S$91,790, Cat D S$10,489, Cat E S$136,000 (+S$2, now the highest). Bids/quota: A 1,464/1,193 (1.23x, from 1.70x), B 1,066/951 (1.12x, from 1.21x), E 466/266.",
+              "source": "https://coewatch.sg/wrap/2026-11-2"
+            },
+            {
+              "text": "Next bidding 7–9 Dec 2026, the last December rounds before the EV Early Adoption Incentive ends on 31 Dec.",
+              "source": "https://singpromos.com/news/coe-nov-2026-2nd-bidding-sees-cat-a-fall-s8901-to-s130100-as-most-premiums-ease-309947"
+            }
+          ],
+          "first_order": "Last brief's 'premiums falling' trigger fired: Cat B fell below S$130,100 with bids/quota sliding toward 1.1x. Demand thinned in both car categories (Cat A bids fell by over 550). Cat B at S$125,600 is still S$45.6K above the S$80K thesis level and above the S$110K gate.",
+          "second_order": [
+            {
+              "sector": "Car dealers / distributors",
+              "effect": "Thinner bidding after the record Cat A round suggests the EV-incentive pull-forward is being used up; dealers may lean harder on discounts in December.",
+              "direction": "down"
+            },
+            {
+              "sector": "Car financing / PHV fleets",
+              "effect": "A falling stock market and tighter credit tone (SG banks −5–7%) work against financing-driven PHV bidding — the dealer-pullback gate's channel.",
+              "direction": "down"
+            },
+            {
+              "sector": "Used cars / PQP",
+              "effect": "Lower premiums will feed through to a lower PQP over the next three months, easing renewal costs and used-car prices with a lag.",
+              "direction": "down"
+            }
+          ],
+          "lean": "bearish",
+          "strength": "moderate",
+          "evidence": [
+            "Cat B S$125,600 (−5.1%), bids/quota 1.12x vs 1.21x and ~1.3x two rounds ago.",
+            "Cat A fell S$8,901 from its record as bids dropped from 2,018 to 1,464.",
+            "Quota Nov–Jan is 19,298 (+1.1%), so supply is not the driver; demand is.",
+            "Thesis gates: COE gate still missed (Cat B > S$110K) but moving the right way; STI gate moved (STI −4.9%); dealer-pullback still anecdotal."
+          ],
+          "consensus": [
+            "Dealers had expected Cat A above S$140K into year-end — that did not happen this round.",
+            "Commentary expects a post-incentive dip in early-2027 rounds.",
+            "PHV fleet and easy financing still widely cited as keeping Cat B high."
+          ],
+          "levels": [
+            {
+              "name": "COE Cat B premium (S$)",
+              "ticker": "COE-CATB",
+              "last": 125600,
+              "support": null,
+              "resistance": null,
+              "low_52w": null,
+              "high_52w": null,
+              "your_band": null
+            },
+            {
+              "name": "COE Cat A premium (S$)",
+              "ticker": "COE-CATA",
+              "last": 130100,
+              "support": null,
+              "resistance": null,
+              "low_52w": null,
+              "high_52w": 139001,
+              "your_band": null
+            },
+            {
+              "name": "COE Cat E premium (S$)",
+              "ticker": "COE-CATE",
+              "last": 136000,
+              "support": null,
+              "resistance": null,
+              "low_52w": null,
+              "high_52w": null,
+              "your_band": null
+            }
+          ],
+          "flip_if": "Back to mixed if Cat B rebounds above S$130,000 on 9 Dec or bids/quota returns above 1.25x. Stronger bearish (toward the thesis) if Cat B falls below ~S$121K (bottom of the recent range) with bids/quota near 1.0x, or the February–April quota rises materially.",
+          "benchmark": {
+            "name": "COE Cat B premium (S$)",
+            "ticker": "COE-CATB",
+            "price_at_publish": 125600
+          },
+          "check_on": "2027-02-22",
+          "result": null
+        },
+        {
+          "theme": "Energy",
+          "region": "Global",
+          "headline": "Brent falls a third week (front-month ~US$90) as Hormuz flows return near pre-war levels; energy stocks drop 7% with the market ahead of the 29 Nov OPEC+ meeting",
+          "what_happened": [
+            {
+              "text": "Brent Jan settled US$92.57 on 20 Nov (−3.4% w/w); WTI US$83.41 (−4.4%). Third straight weekly loss. Hormuz shipments reported back to about pre-war levels.",
+              "source": "https://discoveryalert.com/analysis/crude-oil-price-outlook-brent-opec-november-2026/"
+            },
+            {
+              "text": "Despite escalation (Iran claims strikes on US assets in Kuwait and Bahrain; US strikes Qeshm Island; Houthis target Riyadh), Trump said he is 'not rushing into any decision' on Iran until after the new year. Brent traded US$90–96 for the week.",
+              "source": "https://www.al-monitor.com/originals/2026/11/oil-heads-third-weekly-loss-iran-tests-us-blockade-crude-transfer"
+            },
+            {
+              "text": "OPEC+ meets 29 Nov to set 2027 framework; ~2 mb/d of cuts remain through end-2026. Forecasts cited: IEA 3.8 mb/d 2027 surplus, Goldman ~2 mb/d; UBS ~US$80 2027 Brent.",
+              "source": "https://discoveryalert.com/analysis/crude-oil-price-outlook-brent-opec-november-2026/"
+            }
+          ],
+          "first_order": "The war premium keeps draining because physical flows are back, even as attacks continue. Energy equities lost their safe-haven role this week (XLE −6.8%) as the broad sell-off and lower crude hit together, breaking last week's 'stocks up, oil down' divergence.",
+          "second_order": [
+            {
+              "sector": "Airlines (SIA)",
+              "effect": "Brent near US$90 vs US$118 resistance cuts jet-fuel costs into Q4/Q1, supporting margins if travel demand holds through the equity sell-off.",
+              "direction": "up"
+            },
+            {
+              "sector": "Refiners / petrochem (Jurong Island)",
+              "effect": "Lower crude helps feedstock costs; margins depend on product demand, which weakens if the growth scare deepens.",
+              "direction": "mixed"
+            },
+            {
+              "sector": "Inflation / central banks",
+              "effect": "Cheaper oil takes pressure off headline CPI, partly offsetting the hot US October print that is driving the December Fed hike.",
+              "direction": "down"
+            }
+          ],
+          "lean": "bearish",
+          "strength": "moderate",
+          "evidence": [
+            "Brent front-month 89.95 (price data), 20-day low 87.70; three straight weekly declines.",
+            "XLE 60.51 at its 20-day low (60.34), down from 64.96.",
+            "Hormuz flows reported near pre-war levels; agencies forecast large 2027 surpluses.",
+            "Escalation headlines did not lift prices — the market is pricing flows, not threats."
+          ],
+          "consensus": [
+            "OPEC+ holding cuts would be a short-lived rally; loosening would be bearish.",
+            "Several banks see 2027 Brent in the US$78–90 range."
+          ],
+          "levels": [
+            {
+              "name": "Brent crude (front month)",
+              "ticker": "BZ",
+              "last": 89.95,
+              "support": 87.7,
+              "resistance": 118.0,
+              "low_52w": 58.72,
+              "high_52w": 126.1,
+              "your_band": null
+            },
+            {
+              "name": "WTI crude (front month)",
+              "ticker": "CL",
+              "last": 83.41,
+              "support": 80.78,
+              "resistance": 104.99,
+              "low_52w": 54.98,
+              "high_52w": 119.48,
+              "your_band": null
+            },
+            {
+              "name": "Energy Select Sector SPDR",
+              "ticker": "XLE",
+              "last": 60.51,
+              "support": 60.34,
+              "resistance": 70.15,
+              "low_52w": 42.56,
+              "high_52w": 70.15,
+              "your_band": null
+            },
+            {
+              "name": "Exxon Mobil",
+              "ticker": "XOM",
+              "last": 159.99,
+              "support": 158.6,
+              "resistance": 187.32,
+              "low_52w": 111.24,
+              "high_52w": 187.32,
+              "your_band": null
+            },
+            {
+              "name": "Shell ADR",
+              "ticker": "SHEL",
+              "last": 93.58,
+              "support": 93.35,
+              "resistance": 108.5,
+              "low_52w": 66.26,
+              "high_52w": 108.5,
+              "your_band": null
+            }
+          ],
+          "flip_if": "Toward mixed or bullish if OPEC+ deepens cuts on 29 Nov, a US–Iran strike actually disrupts Hormuz flows again, or Brent retakes ~US$96 (last week's range top). Stronger bearish if OPEC+ adds barrels or Brent closes below US$87.70 (20-day low).",
+          "benchmark": {
+            "name": "Energy Select Sector SPDR",
+            "ticker": "XLE",
+            "price_at_publish": 60.51
+          },
+          "check_on": "2027-02-22",
+          "result": null
+        },
+        {
+          "theme": "Energy",
+          "region": "SG",
+          "headline": "Asian spot LNG falls US$3.45 to US$27.55 on strong Qatari loadings — the first real relief for SG's gas-fired grid — but Keppel and Sembcorp fall with the market",
+          "what_happened": [
+            {
+              "text": "Northeast Asia spot LNG (4–8 weeks out) fell US$3.45 w/w to US$27.55/MMBtu in the week to 17 Nov, on strong Qatari cargo loadings; it was ~US$31 the week before.",
+              "source": "https://www.energyintel.com/000001a1-e952-daf8-a9af-fbdbab590000"
+            },
+            {
+              "text": "Earlier context: JKM ~US$31.8 on 3–4 Nov; QatarEnergy force majeure stated to run to at least end-December; IEA expects 2026 global LNG output to fall ~3%.",
+              "source": "https://discoveryalert.com/analysis/lng-prices-qatar-force-majeure-jkm-november-2026/"
+            },
+            {
+              "text": "Sembcorp 5.54 (−3.5% w/w) and Keppel 8.85 (−9.9%, new 52-week low) on 20 Nov, per SGX price data.",
+              "source": "https://finance.yahoo.com/quote/BN4.SI/"
+            }
+          ],
+          "first_order": "LNG — not oil — sets SG power costs, and it finally moved: a ~13% drop in one week if it holds would lighten the Q1 2027 tariff (announced late December, Q4 2026 at 28.59 c/kWh). The gencos' share prices are trading the AI/data-centre sell-off instead.",
+          "second_order": [
+            {
+              "sector": "SP Group tariff → households and SMEs",
+              "effect": "Lower spot LNG over December would feed the Q1 tariff with a lag; relief for household bills and the electricity-tariff gate in Norman's COE thesis.",
+              "direction": "down"
+            },
+            {
+              "sector": "Gencos (Sembcorp, Keppel)",
+              "effect": "Cheaper fuel helps spark spreads, but the data-centre demand story is under pressure from the AI funding pullback and the proposed US tax on overseas DC builds.",
+              "direction": "mixed"
+            },
+            {
+              "sector": "SG staples / F&B operators",
+              "effect": "Lower electricity costs in 2027 would ease cold-chain and store costs for grocers like Sheng Siong.",
+              "direction": "up"
+            }
+          ],
+          "lean": "mixed",
+          "strength": "weak",
+          "evidence": [
+            "NE Asia spot LNG US$27.55 (17 Nov) vs ~US$31 a week earlier.",
+            "Keppel 8.85 broke last brief's 9.30 support; Sembcorp 5.54 broke 5.61 (last week's bearish trigger).",
+            "Q4 2026 household tariff 28.59 c/kWh; no Q1 tariff yet."
+          ],
+          "consensus": [
+            "Analysts expect LNG to stay tight into 2027 while Qatar's force majeure lasts.",
+            "Gencos are broadly seen as data-centre power winners."
+          ],
+          "levels": [
+            {
+              "name": "Sembcorp Industries",
+              "ticker": "U96",
+              "last": 5.54,
+              "support": 5.46,
+              "resistance": 6.01,
+              "low_52w": 5.13,
+              "high_52w": 6.9,
+              "your_band": null
+            },
+            {
+              "name": "Keppel",
+              "ticker": "BN4",
+              "last": 8.85,
+              "support": 8.73,
+              "resistance": 10.44,
+              "low_52w": 8.73,
+              "high_52w": 12.83,
+              "your_band": null
+            },
+            {
+              "name": "SP Group household tariff (c/kWh, Q4 2026)",
+              "ticker": "SP-TARIFF",
+              "last": 28.59,
+              "support": null,
+              "resistance": null,
+              "low_52w": null,
+              "high_52w": null,
+              "your_band": null
+            },
+            {
+              "name": "Asian spot LNG (US$/MMBtu, 17 Nov)",
+              "ticker": "JKM",
+              "last": 27.55,
+              "support": null,
+              "resistance": null,
+              "low_52w": null,
+              "high_52w": null,
+              "your_band": null
+            }
+          ],
+          "flip_if": "Bullish for gencos if Sembcorp retakes 6.01 (20-day high) or signs DC power contracts. Bearish if Sembcorp breaks 5.46 (20-day low) or LNG rebounds above US$31. A Q1 tariff cut in late December would confirm the relief.",
+          "benchmark": {
+            "name": "Sembcorp Industries",
+            "ticker": "U96",
+            "price_at_publish": 5.54
+          },
+          "check_on": "2027-02-22",
+          "result": null
+        },
+        {
+          "theme": "Staples",
+          "region": "Global",
+          "headline": "Walmart raises FY27 guidance for the third time and staples rise 1.7% on Friday as the S&P drops 3.7%; XLP still slips 2% on the week",
+          "what_happened": [
+            {
+              "text": "Walmart Q3 FY27 (19 Nov): revenue US$188.8bn (+5.2%), US comp ex-fuel +2.9% (transactions +1.5%, ticket +1.4%), gross margin 24.5% (+30bp), e-commerce +17%, advertising +25%. FY27 guidance raised: sales +4.9–5.2% cc, adj. EPS US$2.84–2.89.",
+              "source": "https://www.sec.gov/Archives/edgar/data/0000104169/000010416926000168/earningsreleasefy27q3.htm"
+            },
+            {
+              "text": "On 20 Nov consumer staples rose ~1.7% while tech fell ~5% — one of five S&P sectors up on the day.",
+              "source": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-plunge-131303598.html"
+            }
+          ],
+          "first_order": "Walmart shows pricing power without volume loss: margins up, transactions positive, guidance raised. Staples are acting as the place money hides when the AI trade breaks — they fell far less than the market this week.",
+          "second_order": [
+            {
+              "sector": "Retail media / advertising",
+              "effect": "Walmart ad revenue +25% says brands keep paying for shelf and screen space; supports retailer margins at suppliers' expense.",
+              "direction": "up"
+            },
+            {
+              "sector": "Branded suppliers (Unilever, Nestlé)",
+              "effect": "Retailers gaining margin via ads and membership squeezes suppliers' share; both fell ~3% on the week.",
+              "direction": "down"
+            },
+            {
+              "sector": "Consumer discretionary",
+              "effect": "Slowing US Walmart ticket growth (1.4% vs 2.7%) and the equity wealth hit point to more trading down.",
+              "direction": "down"
+            }
+          ],
+          "lean": "bullish",
+          "strength": "weak",
+          "evidence": [
+            "Walmart FY27 guidance raised (sales, operating income, EPS).",
+            "US comp slowed to 2.9% from 4.5% last year — growth is decelerating even as margins rise.",
+            "XLP 90.46 (−2.0% w/w) vs S&P 500 −8.6%; above 20-day low 86.36.",
+            "Costco 1,102 near its 1,123.67 high; PG flat at 169.37."
+          ],
+          "consensus": [
+            "Staples are seen as the default rotation in a tech correction.",
+            "Some argue staples valuations are already stretched after the run to 52-week highs."
+          ],
+          "levels": [
+            {
+              "name": "Consumer Staples Select SPDR",
+              "ticker": "XLP",
+              "last": 90.46,
+              "support": 86.36,
+              "resistance": 93.48,
+              "low_52w": 74.85,
+              "high_52w": 93.48,
+              "your_band": null
+            },
+            {
+              "name": "Procter & Gamble",
+              "ticker": "PG",
+              "last": 169.37,
+              "support": 157.4,
+              "resistance": 173.59,
+              "low_52w": 133.74,
+              "high_52w": 173.59,
+              "your_band": null
+            },
+            {
+              "name": "Walmart",
+              "ticker": "WMT",
+              "last": 127.95,
+              "support": 118.11,
+              "resistance": 131.82,
+              "low_52w": 102.15,
+              "high_52w": 134.84,
+              "your_band": null
+            },
+            {
+              "name": "Costco",
+              "ticker": "COST",
+              "last": 1102.15,
+              "support": 978.87,
+              "resistance": 1123.67,
+              "low_52w": 839.11,
+              "high_52w": 1123.67,
+              "your_band": null
+            },
+            {
+              "name": "Unilever ADR",
+              "ticker": "UL",
+              "last": 63.82,
+              "support": 62.81,
+              "resistance": 68.55,
+              "low_52w": 53.55,
+              "high_52w": 72.51,
+              "your_band": null
+            },
+            {
+              "name": "Nestlé ADR",
+              "ticker": "NSRGY",
+              "last": 101.17,
+              "support": 99.39,
+              "resistance": 107.5,
+              "low_52w": 87.46,
+              "high_52w": 107.5,
+              "your_band": null
+            }
+          ],
+          "flip_if": "Bearish if XLP closes below 86.36 (20-day low) — a sign the sell-off is turning into a general liquidity dump — or holiday sales data show volumes slipping. Stronger bullish if XLP breaks 93.48 while the market stays weak.",
+          "benchmark": {
+            "name": "Consumer Staples Select SPDR",
+            "ticker": "XLP",
+            "price_at_publish": 90.46
+          },
+          "check_on": "2027-02-22",
+          "result": null
+        },
+        {
+          "theme": "Staples",
+          "region": "SG",
+          "headline": "SG staples keep making lows: Sheng Siong falls to 2.19 and Wilmar breaks 2.91 — last week's 'stronger bearish' trigger",
+          "what_happened": [
+            {
+              "text": "20 Nov closes (SGX price data): Sheng Siong 2.19 (−5.6% w/w, 52-week low), Wilmar 2.85 (−3.1%, 52-week low), DFI Retail 3.53 (−2.5%), Thai Beverage 0.42 (−1.2%).",
+              "source": "https://finance.yahoo.com/quote/OV8.SI/"
+            }
+          ],
+          "first_order": "Unlike US staples, SG staples are not acting as a hiding place: they fell with the market. Grocers face cost pressure (power, wages) without Walmart-style ad and membership income to offset it.",
+          "second_order": [
+            {
+              "sector": "Palm oil / agri inputs (Wilmar)",
+              "effect": "Lower crude cuts biodiesel demand and palm-oil prices, weighing on Wilmar's margin mix.",
+              "direction": "down"
+            },
+            {
+              "sector": "Grocers (Sheng Siong, DFI)",
+              "effect": "Lower spot LNG, if it holds, would ease 2027 store power costs — the one cost tailwind in view.",
+              "direction": "up"
+            }
+          ],
+          "lean": "bearish",
+          "strength": "moderate",
+          "evidence": [
+            "Sheng Siong 2.19 broke 2.28 (last week's trigger) to a new 52-week low; 20-day low 2.17.",
+            "Wilmar 2.85 broke 2.91 to a new 52-week low.",
+            "ThaiBev's FY2026 results (year to 30 Sep) were not found in verifiable sources this week; the stock sits at 0.42 vs 52-week low 0.405."
+          ],
+          "consensus": [
+            "SG grocers are usually called defensive, and brokers' views are generally positive on dividend yield.",
+            "Palm oil seen softening with crude."
+          ],
+          "levels": [
+            {
+              "name": "Sheng Siong",
+              "ticker": "OV8",
+              "last": 2.19,
+              "support": 2.17,
+              "resistance": 2.89,
+              "low_52w": 2.17,
+              "high_52w": 3.42,
+              "your_band": null
+            },
+            {
+              "name": "Wilmar International",
+              "ticker": "F34",
+              "last": 2.85,
+              "support": 2.83,
+              "resistance": 3.38,
+              "low_52w": 2.83,
+              "high_52w": 3.95,
+              "your_band": null
+            },
+            {
+              "name": "DFI Retail Group",
+              "ticker": "D01",
+              "last": 3.53,
+              "support": 3.3,
+              "resistance": 3.94,
+              "low_52w": 3.03,
+              "high_52w": 4.63,
+              "your_band": null
+            },
+            {
+              "name": "Thai Beverage",
+              "ticker": "Y92",
+              "last": 0.42,
+              "support": 0.41,
+              "resistance": 0.45,
+              "low_52w": 0.405,
+              "high_52w": 0.475,
+              "your_band": null
+            }
+          ],
+          "flip_if": "Toward mixed if Sheng Siong reclaims 2.32 and SG October food CPI comes in soft. Stronger bearish if Sheng Siong breaks 2.17 and Wilmar 2.83 (20-day lows).",
+          "benchmark": {
+            "name": "Sheng Siong",
+            "ticker": "OV8",
+            "price_at_publish": 2.19
+          },
+          "check_on": "2027-02-22",
+          "result": null
+        },
+        {
+          "theme": "Macro",
+          "region": "Global",
+          "headline": "A December Fed hike stays ~95% priced, but the equity rout pulls the US 10-year down to 4.91% and long bonds rally 2.6%; gold falls 9.5% to a 52-week low",
+          "what_happened": [
+            {
+              "text": "Philadelphia Fed President Paulson signalled a hike; CME FedWatch puts ~95% odds on a hike at the 9 Dec meeting. 10-year near 4.9–4.94% from 5.05%.",
+              "source": "https://fortune.com/2026/11/20/sp-500-correction-panic-selling-ai-selloff-nasdaq-2026-gains-bnp-paribas/"
+            },
+            {
+              "text": "S&P 500 −8.6% on the week and in correction (7 straight losses, longest since Feb 2020); VIX ~35.9; bitcoin ~US$59,000; gold −4% Friday to ~US$3,515–3,540.",
+              "source": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-plunge-131303598.html"
+            },
+            {
+              "text": "UMich sentiment: households with the most stock holdings reported worse finances, 'consistent with continued AI-related agitation in stock markets' (Hsu).",
+              "source": "https://fortune.com/2026/11/20/sp-500-correction-panic-selling-ai-selloff-nasdaq-2026-gains-bnp-paribas/"
+            }
+          ],
+          "first_order": "The Fed is hiking into an equity correction. Long bonds are getting a flight-to-quality bid even with a hike priced, which means the market is starting to price growth risk over inflation risk. Gold falling alongside stocks points to forced selling and liquidity needs, not a safe-haven trade.",
+          "second_order": [
+            {
+              "sector": "Credit / private lending",
+              "effect": "SpaceX at 8.3% on debt and VIX at 36 mean wider spreads for weaker borrowers; HYG at its 20-day low.",
+              "direction": "down"
+            },
+            {
+              "sector": "SG rates / SORA and mortgages",
+              "effect": "A Fed hike keeps SGD rates firm near term; a US growth scare would pull them back in 2027 — relevant to the house-deposit bucket's yield.",
+              "direction": "mixed"
+            },
+            {
+              "sector": "Wealth effect → consumption",
+              "effect": "An 8–12% equity drawdown hits high-income US spending first (UMich data already shows it), feeding into discretionary and travel demand.",
+              "direction": "down"
+            }
+          ],
+          "lean": "mixed",
+          "strength": "moderate",
+          "evidence": [
+            "US 10-year 4.912% vs 5.154% last week; 20-day low 4.814%.",
+            "TLT 81.45 (+2.6% w/w), near its 20-day high 82.42.",
+            "Dec hike ~95% priced; Fed meets 9 Dec.",
+            "Gold 3,515 at a 52-week low; USD/SGD flat at 1.288."
+          ],
+          "consensus": [
+            "Most expect the Fed to hike 25bp on 9 Dec and then pause.",
+            "Some strategists argue the correction will push the Fed toward a single 'one and done' hike."
+          ],
+          "levels": [
+            {
+              "name": "US 10-year Treasury yield (%)",
+              "ticker": "US10Y",
+              "last": 4.912,
+              "support": 4.814,
+              "resistance": 5.174,
+              "low_52w": 3.956,
+              "high_52w": 5.364,
+              "your_band": null
+            },
+            {
+              "name": "iShares 20+ Year Treasury Bond ETF",
+              "ticker": "TLT",
+              "last": 81.45,
+              "support": 79.11,
+              "resistance": 82.42,
+              "low_52w": 76.11,
+              "high_52w": 87.76,
+              "your_band": null
+            },
+            {
+              "name": "S&P 500",
+              "ticker": "^GSPC",
+              "last": 6910.39,
+              "support": 6882.66,
+              "resistance": 7758.43,
+              "low_52w": 6316.91,
+              "high_52w": 7844.52,
+              "your_band": null
+            },
+            {
+              "name": "CBOE Volatility Index",
+              "ticker": "^VIX",
+              "last": 35.89,
+              "support": 16.21,
+              "resistance": 40.03,
+              "low_52w": 13.38,
+              "high_52w": 40.03,
+              "your_band": null
+            },
+            {
+              "name": "USD/SGD",
+              "ticker": "SGD=X",
+              "last": 1.2882,
+              "support": 1.2755,
+              "resistance": 1.2919,
+              "low_52w": 1.2588,
+              "high_52w": 1.3096,
+              "your_band": null
+            },
+            {
+              "name": "Gold futures (US$/oz)",
+              "ticker": "GC",
+              "last": 3515.4,
+              "support": 3502.9,
+              "resistance": 4157.7,
+              "low_52w": 3502.9,
+              "high_52w": 5586.2,
+              "your_band": null
+            }
+          ],
+          "flip_if": "Bullish for bonds if the 10-year breaks below 4.81% (20-day low) and the Fed signals a pause after December. Bearish again if the equity sell-off ends quickly and yields go back above 5.17% (20-day high), or the Fed hikes 50bp.",
+          "benchmark": {
+            "name": "iShares 20+ Year Treasury Bond ETF",
+            "ticker": "TLT",
+            "price_at_publish": 81.45
+          },
+          "check_on": "2027-02-22",
+          "result": null
+        }
+      ]
+    },
+    {
       "date": "2026-11-15",
       "summary": "Two shocks pulled in opposite directions. Hot US inflation (October CPI +0.4% m/m, PPI +6.5% y/y) pushed the 10-year to 5.15% and fully priced a December Fed hike; long bonds fell 3% and gold hit a 52-week low. That rate jump hit SG REITs (CLAR −4.3%) more than banks, and the STI slipped 1.2% to 5,232. Nvidia fell 12.75% after Jensen Huang resigned, but the rest of the chip sector rose (SMH +4.9%, AMD +19%). Brent fell a second week to US$95.84 even as Iran denied talks. Spot LNG stays near a four-year high, so SG's Q1 power tariff gets no relief from cheaper oil.",
       "quiet": [
