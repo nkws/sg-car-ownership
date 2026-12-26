@@ -389,8 +389,8 @@ def project_outcomes(category: str = "Category A",
     drivers = tilt["drivers"]
     step = max(100, _round100(anchor * STEP_PCT))
 
-    this_q = quarter_band_for(today, offset=0)
-    next_q = quarter_band_for(today, offset=1)
+    this_q = quarter_band_for(today, offset=0, category=category)
+    next_q = quarter_band_for(today, offset=1, category=category)
 
     next_exercise = _next_exercise_horizon(
         anchor, step, this_q, leans, drivers, category, tilt["label"], notes)

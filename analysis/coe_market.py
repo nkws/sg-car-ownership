@@ -121,7 +121,7 @@ FORCE_DATA = [
 # Q2-Q3 2026 keep their original Mar 2026 forecast ranges so the miss stays
 # visible; the note records the actual outcome. Q4 2026 onward were revised on
 # 13 Oct 2026 after Cat A set records and quotas stayed flat.
-OUTLOOK_REVISED = "13 Oct 2026"
+OUTLOOK_REVISED = "27 Dec 2026"
 
 QUARTERLY_OUTLOOK = [
     {"quarter": "Q2 2026 (Apr-Jun)", "range": "\\$105K - \\$115K", "outlook": "Missed — came in above band",
@@ -141,12 +141,20 @@ QUARTERLY_OUTLOOK = [
              "Outcome (added 26 Dec): both edges broke. Cat A set a new record of \\$139,001 on 4 Nov, "
              "then fell to \\$115,001 on 23 Dec; Cat B dropped 30% that round to \\$90,001. Dealers "
              "cited pulled-forward EV demand and few fleet bids, and several expect a rebound."},
-    {"quarter": "Q1 2027 (Jan-Mar)", "range": "\\$110K - \\$135K", "outlook": "Wide — policy-driven",
+    {"quarter": "Q1 2027 (Jan-Mar)", "range": "\\$110K - \\$135K", "outlook": "Wide — test is whether 23 Dec holds",
+     "range_b": "\\$85K - \\$120K",
      "color": "#f28e2b",
-     "note": "Revised Oct 2026 (was \\$88K-\\$105K). EEAI ends, VES EV rebate drops to \\$20K. "
-             "Category-merger findings due H1 2027; uncertainty about feebate bands could "
-             "either pull bids forward or freeze them. Low confidence."},
+     "note": "Range is Cat A, revised Oct 2026 (was \\$88K-\\$105K); Cat A's \\$115,001 on 23 Dec sits "
+             "inside it. Cat B has already broken below at \\$90,001. Updated 27 Dec: the Cat B fall came "
+             "on unchanged demand (1,138 bids vs 1,139, same 951 quota), so bidders bid lower rather "
+             "than fewer bidders turning up — consistent with fleet and pulled-forward EV money "
+             "stepping back in a holiday round. Read as a one-round signal until the 6 Jan and 20 Jan "
+             "exercises confirm it. EEAI ends and the VES EV rebate drops to \\$20K on 1 Jan; the "
+             "category-merger findings are due H1 2027. Cat B band (\\$85K-\\$120K, set 27 Dec) "
+             "is a judgement call anchored on the 23 Dec print and the 2026 Cat B low of \\$110,890. "
+             "Low confidence."},
     {"quarter": "Q2-Q3 2027", "range": "\\$100K - \\$130K", "outlook": "Dip only if supply finally rises",
+     "range_b": "\\$90K - \\$125K",
      "color": "#b07aa1",
      "note": "Revised Oct 2026 (was \\$90K-\\$110K). A move toward \\$100K needs quotas to "
              "actually expand from the 2016-17 deregistration echo. PARF cut reduces early "
@@ -154,23 +162,25 @@ QUARTERLY_OUTLOOK = [
 ]
 
 STRATEGY_ITEMS = [
-    {"label": "Primary Window", "value": "Jul - Nov 2026 (did not open)",
-     "detail": "The trigger was Cat A below \\$95K in Aug-Oct. Cat A instead ran \\$124K-\\$133K. "
-               "The original window has effectively failed; the Nov-Jan quota is the next test."},
-    {"label": "Aggressive Target", "value": "\\$80K Cat A",
-     "detail": "Was a ~20% scenario in Mar 2026. Now ~\\$50K below market with no supply "
-               "signal pointing there — treat as very unlikely in the next two quarters."},
-    {"label": "Realistic Target", "value": "\\$88K - \\$95K Cat A (under review)",
-     "detail": "Original Mar 2026 trough call. Needs a sustained quota increase to become "
-               "live again; not supported by any round since March."},
-    {"label": "EV Incentives", "value": "Up to \\$30K in 2026 → \\$20K in 2027",
-     "detail": "2026: VES Band A rebate \\$22,500 + EEAI 45% of ARF capped at \\$7,500. "
-               "2027: VES Band A \\$20,000 only (EEAI ends 31 Dec 2026). Max loss ~\\$10K."},
-    {"label": "Risk of Waiting", "value": "~\\$10K incentive cliff on 1 Jan 2027",
-     "detail": "Waiting into 2027 only pays if the COE you'd win falls by more than ~\\$10K "
-               "(less if your EV doesn't get the full \\$7,500 EEAI). A possible Cat A/B merger "
-               "with a ±\\$15K OMV feebate is a second, larger unknown — not yet policy, but "
-               "reported examples put the Model Y RWD in the surcharge band under both options."},
+    {"label": "Plan", "value": "Run current car to COE expiry (Aug 2028)",
+     "detail": "Set Dec 2026. No purchase is forced before then, so the 1 Jan 2027 incentive "
+               "cliff no longer drives timing. The thesis is a watch, not a bid plan."},
+    {"label": "Target", "value": "\\$80K Cat B (Tesla Model Y L)",
+     "detail": "Cat B closed \\$90,001 on 23 Dec 2026 — \\$10K away, down from ~\\$50K away in "
+               "October. Gate 3 (Cat B below \\$110K) has cleared for the first time."},
+    {"label": "What 23 Dec shows", "value": "A price drop, not a demand drop",
+     "detail": "1,138 bids for 951 COEs vs 1,139 for 951 on 9 Dec. Bid prices fell; bid "
+               "count did not. Evidence: LTA results. Inference: marginal fleet/PHV and "
+               "pulled-forward EV bids stepped back in a holiday-week round."},
+    {"label": "Confirmation test", "value": "Cat B ≤ ~\\$100K on 6 Jan and 20 Jan",
+     "detail": "Same rule as the September spike: one holiday-adjacent round should not "
+               "settle the thesis either way. A rebound above \\$110K would mark 23 Dec as noise."},
+    {"label": "Watch: Cat A above Cat B", "value": "\\$25K inversion (\\$115,001 vs \\$90,001)",
+     "detail": "Unusual. If it persists it matters for the category-merger debate and for "
+               "which category an EV falls into after the 110kW line."},
+    {"label": "EV incentives", "value": "Up to \\$30K in 2026 → \\$20K from 1 Jan 2027",
+     "detail": "Not relevant to a 2028 purchase except as a cause of December's pulled-forward "
+               "EV demand, which may leave January bidding thinner."},
 ]
 
 WHY_DIFFERENT = [
@@ -477,7 +487,8 @@ def _band_index_for(today: datetime) -> int | None:
     return None
 
 
-def quarter_band_for(today: datetime | None = None, offset: int = 0) -> dict | None:
+def quarter_band_for(today: datetime | None = None, offset: int = 0,
+                     category: str | None = None) -> dict | None:
     """The curated outlook band for `today`'s quarter, or `offset` quarters on.
 
     offset=0 → the quarter containing today; offset=1 → the next listed quarter.
@@ -493,7 +504,12 @@ def quarter_band_for(today: datetime | None = None, offset: int = 0) -> dict | N
     if not (0 <= j < len(QUARTERLY_OUTLOOK)):
         return None
     item = QUARTERLY_OUTLOOK[j]
-    parsed = _parse_band(item["range"])
+    # Bands are written for Cat A. A quarter may carry its own Cat B band
+    # ("range_b") once the two categories diverge; fall back to the Cat A band.
+    rng = item["range"]
+    if category and category.endswith("B") and item.get("range_b"):
+        rng = item["range_b"]
+    parsed = _parse_band(rng)
     return {
         "quarter": item["quarter"],
         "low": parsed[0] if parsed else None,
@@ -509,17 +525,17 @@ def quarter_band_for(today: datetime | None = None, offset: int = 0) -> dict | N
 # know the structural narrative is a snapshot, not a live document.
 # Originally authored Mar 2026; revised 13 Oct 2026 after Cat A set records
 # instead of dipping (see QUARTERLY_OUTLOOK notes for the original calls).
-THESIS_DATE = datetime(2026, 10, 13)
+THESIS_DATE = datetime(2026, 12, 27)
 
 # Each anchor encodes one numeric/temporal claim from the prose. The audit
 # function checks each against current data and tags it OK / WATCH / STALE so
 # we know when to revisit the narrative.
 THESIS_ANCHORS: list[dict] = [
     {
-        "claim": "Cat A 'currently around $130K'",
+        "claim": "Cat A 'currently around $115K'",
         "tab": "Big Picture",
         "kind": "price_band",
-        "anchor": 130000,
+        "anchor": 115000,
         "tolerance_pct": 8,
     },
     {
@@ -531,25 +547,25 @@ THESIS_ANCHORS: list[dict] = [
         "trough_by": datetime(2027, 9, 30),
     },
     {
-        "claim": "Reference peak: Cat A $133,009 (9 Sep 2026 record)",
+        "claim": "Reference peak: Cat A $139,001 (4 Nov 2026 record)",
         "tab": "Trajectory",
         "kind": "peak_reference",
-        "peak_value": 133009,
-        "peak_period_match": "Sep 26",
+        "peak_value": 139001,
+        "peak_period_match": "Nov 26",
     },
     {
-        "claim": "Cat A–B gap near zero (Cat A above B twice in Q2 2026)",
+        "claim": "Cat B ~$25K below Cat A (23 Dec 2026 inversion)",
         "tab": "Trajectory",
         "kind": "gap_band",
-        "anchor": 1000,
-        "tolerance_pct": 200,
+        "anchor": -25000,
+        "tolerance_pct": 40,
     },
     {
-        "claim": "Original buying window: Oct–Nov 2026 (conditional on a dip)",
+        "claim": "Replacement window: current car's COE expiry, Aug 2028",
         "tab": "Buying Window",
         "kind": "date_window",
-        "start": datetime(2026, 10, 1),
-        "end": datetime(2026, 11, 30),
+        "start": datetime(2028, 2, 1),
+        "end": datetime(2028, 8, 31),
     },
     {
         "claim": "EEAI rebate sunsets Jan 2027",
@@ -632,7 +648,7 @@ def _check_anchor(anchor: dict, stats: dict, today: datetime) -> tuple[str, str]
         gap = stats.get("current_gap")
         if gap is None:
             return ("UNKNOWN", "no premium data available")
-        drift = abs(gap - anchor["anchor"]) / anchor["anchor"] * 100
+        drift = abs(gap - anchor["anchor"]) / abs(anchor["anchor"]) * 100
         if drift <= anchor["tolerance_pct"]:
             return ("OK",
                     f"Current gap ${gap:,.0f} within {drift:.0f}% of "
@@ -711,11 +727,11 @@ def _render_overview():
     if latest:
         anchor_k = round(latest["catA"] / 5000) * 5000 // 1000
         outlook_line = (
-            f"**Revised outlook (low confidence):** Cat A holds around the current "
-            f"~\\${anchor_k}K range through Q4 2026. Any meaningful ease toward "
-            f"\\$100K-\\$120K needs quotas to actually rise and is unlikely before "
-            f"mid-2027. The old \\$85K-\\$95K trough call is not supported by any round "
-            f"since March."
+            f"**Revised outlook (27 Dec 2026, low confidence):** Cat A ~\\${anchor_k}K after "
+            f"falling from a \\$139K record on 4 Nov. Cat B fell 30% to \\$90,001 on 23 Dec "
+            f"on unchanged bid volume — bidders bid lower, not fewer of them. Treat that as one "
+            f"holiday-week round until January confirms it; a sustained ease toward "
+            f"\\$100K-\\$120K for Cat A still needs quotas to rise."
         )
     else:
         outlook_line = (
@@ -1023,16 +1039,18 @@ def _render_forces():
     st.markdown("")
     st.info(
         "Upward forces currently outweigh downward ones, and 2026 data confirms it: instead "
-        "of a moderate dip to \\$85K-\\$95K, Cat A climbed to a \\$133K record. The supply-side "
-        "forces are real but have not reached quotas yet. Until they do, expect Cat A to "
-        "stay in the \\$120K-\\$135K band."
+        "of a moderate dip to \\$85K-\\$95K, Cat A climbed to a \\$139K record (4 Nov). The "
+        "23 Dec round broke that pattern — Cat A \\$115,001, Cat B \\$90,001 — but bid volume "
+        "didn't fall, so it reads as a bid-level drop (fleet and pulled-forward EV money stepping "
+        "back), not the supply-side forces arriving. Quotas are still the test."
     )
 
 
 def _render_buying_window():
     st.caption(
         "Quarter-by-quarter projection plus a tactical strategy for prospective buyers, "
-        "anchored around the EEAI Jan 2027 deadline."
+        "Plan as of Dec 2026: run the current car to COE expiry in Aug 2028 and watch "
+        "Cat B against the \\$80K target."
     )
     st.markdown(
         "Based on the supply cycle, PARF dynamics, EEAI sunset, and demand signals, "
@@ -1058,11 +1076,11 @@ def _render_buying_window():
 
     # Strategy section
     st.markdown("---")
-    st.markdown("**Strategy: Cat A — Tesla Model Y RWD**")
+    st.markdown("**Strategy: Cat B — Tesla Model Y L**")
     st.markdown("")
     st.markdown(
-        "Given a target of Cat A COE ~\\$80K and annual depreciation of ~\\$15K over 10 years, "
-        "here's the tactical picture:"
+        "Target Cat B COE ~\\$80K; current car runs to Aug 2028. "
+        "Here's where the thesis stands:"
     )
     st.markdown("")
 
@@ -1081,9 +1099,9 @@ def _render_buying_window():
         "\\$30K EEAI rebate. That was wrong — EEAI is capped at \\$7,500 in 2026; the \\$30K was "
         "the *combined* EV incentive. The real 1 Jan 2027 cliff is ~\\$10K (EEAI \\$7.5K + VES "
         "rebate stepping from \\$22.5K to \\$20K). So waiting into 2027 pays if the COE you'd "
-        "win falls by more than ~\\$10K. With Cat A at ~\\$130K and no quota increase yet, "
-        "neither outcome is clear — the Nov-Jan quota (late Oct) and the category-merger "
-        "findings (H1 2027) are the two things to watch before committing."
+        "win falls by more than ~\\$10K. Update Dec 2026: with the purchase pushed to Aug 2028, "
+        "the 1 Jan cliff no longer drives timing. The things to watch are January's two rounds "
+        "(does 23 Dec hold?) and the category-merger findings (H1 2027)."
     )
 
 
