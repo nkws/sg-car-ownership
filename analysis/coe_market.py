@@ -165,21 +165,28 @@ STRATEGY_ITEMS = [
     {"label": "Plan", "value": "Run current car to COE expiry (Aug 2028)",
      "detail": "Set Dec 2026. No purchase is forced before then, so the 1 Jan 2027 incentive "
                "cliff no longer drives timing. The thesis is a watch, not a bid plan."},
-    {"label": "Target", "value": "\\$80K Cat B (Tesla Model Y L)",
-     "detail": "Cat B closed \\$90,001 on 23 Dec 2026 — \\$10K away, down from ~\\$50K away in "
-               "October. Gate 3 (Cat B below \\$110K) has cleared for the first time."},
+    {"label": "Deal rule", "value": "Total ≥ \\$50K below the Oct 2026 list price (\\$274,834)",
+     "detail": "Anchored to Tesla's Oct 2026 Model Y L price: \\$144,734 excl. COE (VES + EEAI "
+               "already deducted) + \\$130,100 Cat B. Target total \\$224,834. Fixed anchor, not a "
+               "moving RRP — re-check Tesla's excl.-COE figure before bidding; any change shifts "
+               "the COE ceiling dollar for dollar."},
+    {"label": "Bid ceiling", "value": "~\\$70K Cat B from 2027 (~\\$80K at 2026 rebates)",
+     "detail": "\\$224,834 − \\$144,734 = \\$80,100 at 2026 rebates. From 1 Jan 2027 EEAI (≤\\$7.5K) "
+               "ends and VES drops \\$2.5K, so the car excl. COE rises ~\\$10K → ceiling ~\\$70K "
+               "(assumes the full EEAI applied; band not confirmed). Cat B closed \\$90,001 on "
+               "23 Dec 2026 — ~\\$20K above the 2027 ceiling. Gate 3 (below \\$110K) has cleared."},
     {"label": "What 23 Dec shows", "value": "A price drop, not a demand drop",
      "detail": "1,138 bids for 951 COEs vs 1,139 for 951 on 9 Dec. Bid prices fell; bid "
                "count did not. Evidence: LTA results. Inference: marginal fleet/PHV and "
                "pulled-forward EV bids stepped back in a holiday-week round."},
-    {"label": "If Cat A/B merge", "value": "Merged premium ≤ ~\\$65K-\\$72.5K for the same all-in cost",
+    {"label": "If Cat A/B merge", "value": "Merged premium ≤ ~\\$55K-\\$62.5K for the same deal",
      "detail": "LTA consultation (closed 2 Nov 2026; findings H1 2027): one car category with a "
                "median-OMV feebate — \\$15K surcharge above the median (3-band) or \\$7.5K/\\$15K "
                "(5-band). Evidence: LTA's examples put the Model 3 RWD and Model Y RWD in the "
                "surcharge band. Inference: the Model Y L lands there too. An Aug 2028 purchase "
                "likely falls under the new regime, so the yardstick becomes merged premium + "
-               "surcharge: \\$80K all-in needs a merged premium of ~\\$65K (\\$15K surcharge) to "
-               "~\\$72.5K (\\$7.5K). Harder than the Cat B target, since the merger pools small- "
+               "surcharge: the ~\\$70K ceiling becomes a merged premium of ~\\$55K (\\$15K surcharge) to "
+               "~\\$62.5K (\\$7.5K). Harder than the Cat B target, since the merger pools small- "
                "and large-car demand into one auction."},
     {"label": "Confirmation test", "value": "Cat B ≤ ~\\$100K on 6 Jan and 20 Jan",
      "detail": "Same rule as the September spike: one holiday-adjacent round should not "
@@ -1088,7 +1095,7 @@ def _render_buying_window():
     st.markdown("**Strategy: Cat B — Tesla Model Y L**")
     st.markdown("")
     st.markdown(
-        "Target Cat B COE ~\\$80K; current car runs to Aug 2028. "
+        "Deal rule: total ≥ \\$50K below the Oct 2026 list price → Cat B ceiling ~\\$70K (2027 rebates); current car runs to Aug 2028. "
         "Here's where the thesis stands:"
     )
     st.markdown("")
