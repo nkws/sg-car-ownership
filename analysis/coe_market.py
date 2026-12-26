@@ -172,6 +172,15 @@ STRATEGY_ITEMS = [
      "detail": "1,138 bids for 951 COEs vs 1,139 for 951 on 9 Dec. Bid prices fell; bid "
                "count did not. Evidence: LTA results. Inference: marginal fleet/PHV and "
                "pulled-forward EV bids stepped back in a holiday-week round."},
+    {"label": "If Cat A/B merge", "value": "Merged premium ≤ ~\\$65K-\\$72.5K for the same all-in cost",
+     "detail": "LTA consultation (closed 2 Nov 2026; findings H1 2027): one car category with a "
+               "median-OMV feebate — \\$15K surcharge above the median (3-band) or \\$7.5K/\\$15K "
+               "(5-band). Evidence: LTA's examples put the Model 3 RWD and Model Y RWD in the "
+               "surcharge band. Inference: the Model Y L lands there too. An Aug 2028 purchase "
+               "likely falls under the new regime, so the yardstick becomes merged premium + "
+               "surcharge: \\$80K all-in needs a merged premium of ~\\$65K (\\$15K surcharge) to "
+               "~\\$72.5K (\\$7.5K). Harder than the Cat B target, since the merger pools small- "
+               "and large-car demand into one auction."},
     {"label": "Confirmation test", "value": "Cat B ≤ ~\\$100K on 6 Jan and 20 Jan",
      "detail": "Same rule as the September spike: one holiday-adjacent round should not "
                "settle the thesis either way. A rebound above \\$110K would mark 23 Dec as noise."},
