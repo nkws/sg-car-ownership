@@ -23,7 +23,8 @@ def flat_to_eir(flat_rate, tenure_years):
     return (2 * n * flat_rate) / (n + 1)
 
 
-def calculate_monthly_car_cost(category="cat_a", coe_override=None, flat_rate_override=None):
+def calculate_monthly_car_cost(category="cat_a", coe_override=None, flat_rate_override=None,
+                               vehicle_price=None, tenure_years=None):
     """Calculate total monthly cost of car ownership for a given COE category.
 
     Components:
@@ -42,6 +43,12 @@ def calculate_monthly_car_cost(category="cat_a", coe_override=None, flat_rate_ov
 
     if coe_override is not None:
         params["coe_premium_avg"] = coe_override
+
+    if vehicle_price is not None:
+        params["vehicle_base_price"] = vehicle_price
+
+    if tenure_years is not None:
+        params["loan_tenure_months"] = tenure_years * 12
 
     flat_rate = flat_rate_override if flat_rate_override is not None else params["loan_flat_rate"]
 
@@ -93,29 +100,26 @@ def calculate_monthly_car_cost(category="cat_a", coe_override=None, flat_rate_ov
     }
 
 
-def calculate_all_costs():
-    """Calculate costs for both COE categories, using latest COE data if available."""
+def latest_coe(category):
+    """Latest COE premium for "cat_a"/"cat_b"; config default if no data yet."""
     from collectors.coe_premium import get_latest_premiums
 
-    latest_premiums = get_latest_premiums()
-    results = {}
+    wanted = "category a" if category == "cat_a" else "category b"
+    try:
+        for key, val in get_latest_premiums().items():
+            if isinstance(key, str) and wanted in key.lower() and val:
+                return val
+    except Exception as e:
+        print(f"Latest COE lookup failed, using config default: {e}")
+    return CAR_COSTS[category]["coe_premium_avg"]
 
-    for category in ["cat_a", "cat_b"]:
-        # Try to use actual COE premium
-        coe_override = None
-        if latest_premiums:
-            # COE data may use different labels
-            for key, val in latest_premiums.items():
-                if isinstance(key, str):
-                    key_lower = key.lower()
-                    if category == "cat_a" and ("cat a" in key_lower or "category a" in key_lower):
-                        coe_override = val
-                    elif category == "cat_b" and ("cat b" in key_lower or "category b" in key_lower):
-                        coe_override = val
 
-        results[category] = calculate_monthly_car_cost(category, coe_override)
-
-    return results
+def calculate_all_costs():
+    """Calculate costs for both COE categories, using latest COE data if available."""
+    return {
+        category: calculate_monthly_car_cost(category, latest_coe(category))
+        for category in ["cat_a", "cat_b"]
+    }
 
 
 def map_income_to_segments():
@@ -186,49 +190,36 @@ def store_cost_model(costs):
     return rows
 
 
-def stress_test(coe_multiplier=1.0, flat_rate_add=0.0):
+def stress_test(coe_multiplier=1.0, flat_rate_add=0.0,
+                user_category=None, vehicle_price=None, tenure_years=None):
     """Run stress test: what happens if COE rises or flat rates increase?
+
+    Starts from the latest COE premium for each category.
 
     Args:
         coe_multiplier: multiplier on current COE premium (1.0 = no change)
         flat_rate_add: additional percentage points on flat rate (not EIR).
                        E.g. 0.5 means flat rate goes from 2.8% to 3.3%.
-
-    Returns segment shifts for each dwelling type.
+        user_category: category that vehicle_price and tenure_years apply to;
+                       the other category keeps its config defaults.
     """
     results = []
     for category in ["cat_a", "cat_b"]:
-        params = CAR_COSTS[category].copy()
-        stressed_coe = params["coe_premium_avg"] * coe_multiplier
-        stressed_flat_rate = params["loan_flat_rate"] + (flat_rate_add / 100)
-
-        total_vehicle_cost = params["vehicle_base_price"] + stressed_coe
-        loan_amount = total_vehicle_cost * 0.60
-        tenure = params["loan_tenure_months"]
-        tenure_years = tenure / 12
-
-        # SG flat rate calculation
-        total_interest = loan_amount * stressed_flat_rate * tenure_years
-        monthly_loan = (loan_amount + total_interest) / tenure
-
-        eir = flat_to_eir(stressed_flat_rate, tenure_years)
-
-        monthly_total = (
-            monthly_loan
-            + params["insurance_annual"] / 12
-            + params["road_tax_annual"] / 12
-            + params["petrol_monthly"]
-            + params["parking_monthly"]
-            + params["maintenance_monthly"]
+        mine = category == user_category
+        cost = calculate_monthly_car_cost(
+            category,
+            coe_override=latest_coe(category) * coe_multiplier,
+            flat_rate_override=CAR_COSTS[category]["loan_flat_rate"] + flat_rate_add / 100,
+            vehicle_price=vehicle_price if mine else None,
+            tenure_years=tenure_years if mine else None,
         )
-
         results.append({
             "category": category,
             "coe_multiplier": coe_multiplier,
             "flat_rate_add": flat_rate_add,
-            "stressed_flat_rate": round(stressed_flat_rate, 4),
-            "stressed_eir": round(eir, 4),
-            "stressed_monthly_cost": round(monthly_total, 2),
+            "stressed_flat_rate": cost["flat_rate"],
+            "stressed_eir": cost["eir"],
+            "stressed_monthly_cost": cost["monthly_total"],
         })
 
     return results

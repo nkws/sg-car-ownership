@@ -174,6 +174,18 @@ for _k, _v in _PROFILE_KEYS.items():
         st.session_state[_k] = _v
 
 
+from analysis.breathing_room import render_breathing_room, seed_state, verdict_inputs
+from config import CAR_COSTS
+
+seed_state()
+
+
+def _reset_vehicle_price() -> None:
+    """Switching category loads that category's typical vehicle price."""
+    _cat = st.session_state["profile_vehicle_cat"]
+    st.session_state["profile_vehicle_price"] = CAR_COSTS[_cat]["vehicle_base_price"]
+
+
 def _set_income(val: int) -> None:
     st.session_state["profile_income"] = val
 
@@ -229,6 +241,7 @@ with st.sidebar:
         options=["cat_a", "cat_b"],
         format_func=lambda x: "Cat A (≤1600cc)" if x == "cat_a" else "Cat B (>1600cc)",
         key="profile_vehicle_cat",
+        on_change=_reset_vehicle_price,
     )
     st.slider(
         "Vehicle price (OMV + dealer)",
@@ -327,7 +340,12 @@ if signal:
     _market_reason = _worst["summary"]
 
     # Personal stress-tested monthly cost using the sidebar profile.
-    _stress_results = _stress_test(profile["stress_coe_mult"], profile["stress_rate_add"])
+    _stress_results = _stress_test(
+        profile["stress_coe_mult"], profile["stress_rate_add"],
+        user_category=profile["vehicle_category"],
+        vehicle_price=profile["vehicle_price"],
+        tenure_years=profile["loan_tenure_years"],
+    )
     _profile_stress = next(
         (r for r in _stress_results if r["category"] == profile["vehicle_category"]),
         _stress_results[0],
@@ -346,6 +364,7 @@ if signal:
         previous_fsi=_previous_fsi,
         threshold_wait=profile["threshold_wait"],
         threshold_proceed=profile["threshold_proceed"],
+        **verdict_inputs(profile),
     )
     st.session_state["_last_fsi_score"] = _fsi
 
@@ -466,14 +485,19 @@ if signal:
 # single very long scroll. The header above (verdict, FSI cards, alerts,
 # monthly car costs) stays visible as a permanent at-a-glance summary.
 
-tab_coe, tab_outlook, tab_afford, tab_calc, tab_stress, tab_method = st.tabs([
+tab_coe, tab_breathing, tab_outlook, tab_afford, tab_calc, tab_stress, tab_method = st.tabs([
     "COE Market",
+    "Breathing Room",
     "Outlook",
     "Affordability",
     "Calculator",
     "Stress & Risk",
     "Methodology",
 ])
+
+# ─── Breathing Room ──────────────────────────────────────────────────────────
+with tab_breathing:
+    render_breathing_room(profile)
 
 # ─── COE Premium History ─────────────────────────────────────────────────────
 with tab_coe:
@@ -773,7 +797,12 @@ with tab_stress:
     st.markdown("")  # spacer
 
     from models.ratio_model import stress_test as _stress_test_fn
-    _st_results = _stress_test_fn(profile["stress_coe_mult"], profile["stress_rate_add"])
+    _st_results = _stress_test_fn(
+        profile["stress_coe_mult"], profile["stress_rate_add"],
+        user_category=profile["vehicle_category"],
+        vehicle_price=profile["vehicle_price"],
+        tenure_years=profile["loan_tenure_years"],
+    )
     _user_st = next(
         (r for r in _st_results if r["category"] == profile["vehicle_category"]),
         _st_results[0],

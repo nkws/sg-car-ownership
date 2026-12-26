@@ -49,6 +49,11 @@ CAT_AB_DATA = [
     {"period": "Sep 26 R1", "catA": 133009, "catB": 135001},
     {"period": "Sep 26 R2", "catA": 131890, "catB": 133000},
     {"period": "Oct 26 R1", "catA": 130001, "catB": 130100},
+    {"period": "Oct 26 R2", "catA": 132004, "catB": 131901},
+    {"period": "Nov 26 R1", "catA": 139001, "catB": 132334},
+    {"period": "Nov 26 R2", "catA": 130100, "catB": 125600},
+    {"period": "Dec 26 R1", "catA": 128790, "catB": 128989},
+    {"period": "Dec 26 R2", "catA": 115001, "catB": 90001},
 ]
 
 CYCLE_DATA = [
@@ -128,11 +133,14 @@ QUARTERLY_OUTLOOK = [
      "note": "Mar 2026 forecast: moderate dip begins. Actual Cat A \\$123.9K-\\$133.0K, record "
              "\\$133,009 on 9 Sep. Aug-Oct quota rose only 0.2% QoQ, so the expected "
              "deregistration-driven supply rise has not shown up in quotas."},
-    {"quarter": "Q4 2026 (Oct-Dec)", "range": "\\$120K - \\$135K", "outlook": "Elevated plateau",
+    {"quarter": "Q4 2026 (Oct-Dec)", "range": "\\$120K - \\$135K", "outlook": "Missed — new high, then a sharp December drop",
      "color": "#f28e2b",
      "note": "Revised Oct 2026 (was \\$85K-\\$100K). Oct R1 Cat A \\$130,001 after two rounds "
              "of easing off the Sep peak. Watch the Nov-Jan quota (announced late Oct) — the dip thesis "
-             "needs a visible quota increase. EEAI/VES step-down on 1 Jan may lift Dec EV bids."},
+             "needs a visible quota increase. EEAI/VES step-down on 1 Jan may lift Dec EV bids. "
+             "Outcome (added 26 Dec): both edges broke. Cat A set a new record of \\$139,001 on 4 Nov, "
+             "then fell to \\$115,001 on 23 Dec; Cat B dropped 30% that round to \\$90,001. Dealers "
+             "cited pulled-forward EV demand and few fleet bids, and several expect a rebound."},
     {"quarter": "Q1 2027 (Jan-Mar)", "range": "\\$110K - \\$135K", "outlook": "Wide — policy-driven",
      "color": "#f28e2b",
      "note": "Revised Oct 2026 (was \\$88K-\\$105K). EEAI ends, VES EV rebate drops to \\$20K. "

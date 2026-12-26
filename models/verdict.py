@@ -5,6 +5,7 @@ Pure function that combines:
   - User's stressed cost-to-income ratio (computed by the caller)
   - Composite FSI score
   - User-overridable thresholds
+  - Optionally, the one-salary runway from models/household.py
 
 …and returns a single Verdict — headline + recommendation + chip details.
 
@@ -15,6 +16,8 @@ advice" caveat in the UI.
 from __future__ import annotations
 
 from typing import Literal, TypedDict
+
+from models.household import runway_label, runway_status
 
 
 Recommendation = Literal["Wait", "Caution", "Proceed with caution"]
@@ -58,6 +61,8 @@ def compute_verdict(
     previous_fsi: float | None,
     threshold_wait: float,
     threshold_proceed: float,
+    use_runway: bool = False,
+    runway: int | None = None,
 ) -> Verdict:
     """Apply the decision rule.
 
@@ -66,12 +71,22 @@ def compute_verdict(
       market_state in {POSSIBLE, LIKELY, CONFIRMED}  → Wait
       stress_ratio ≤ threshold_proceed AND market STABLE → Proceed with caution
       otherwise                                       → Caution
+
+    With use_runway, a "Fragile" one-salary runway → Wait, and anything short
+    of "Solid" blocks "Proceed with caution". runway=None means savings never
+    run out within the model's horizon.
     """
-    if stress_ratio >= threshold_wait or market_state in _MARKET_STRESS_STATES:
+    runway_state = runway_status(runway) if use_runway else "Solid"
+    if (
+        stress_ratio >= threshold_wait
+        or market_state in _MARKET_STRESS_STATES
+        or runway_state == "Fragile"
+    ):
         recommendation: Recommendation = "Wait"
     elif (
         stress_ratio <= threshold_proceed
         and market_state in _MARKET_STABLE_STATES
+        and runway_state == "Solid"
     ):
         recommendation = "Proceed with caution"
     else:
@@ -80,7 +95,8 @@ def compute_verdict(
     headline = (
         f"Market: {market_state} · "
         f"Your stress-tested ratio: {stress_ratio:.0%} · "
-        f"Recommendation: {recommendation}"
+        + (f"One-salary runway: {runway_label(runway)} · " if use_runway else "")
+        + f"Recommendation: {recommendation}"
     )
 
     return Verdict(
