@@ -2,6 +2,947 @@
   "version": 1,
   "briefs": [
     {
+      "date": "2026-12-28",
+      "summary": "Inflation stayed hot on both sides of the Pacific. US core PCE hit 3.4% (highest since Nov 2023) and SG core CPI jumped to 1.9% against 1.7% expected. The US 10-year closed above 5% every day and TLT broke 79.80. That helped the SG banks (STI +2.6% to 4,826) and hurt bond proxies. Washington wrote chip curbs into law (331–0, Trump will sign): equipment and memory fell, SMH −4.7%. The one big disinflation offset is local: Cat B COE crashed 30% to S$90,001. Private transport is SG's hottest CPI line (+8.9%), so that crash is the swing factor for whether MAS tightens in January.",
+      "quiet": [
+        "Staples (Global): no fundamental news in a holiday week. XLP closed 87.26 on 21 Dec, below last week's 88.02 stronger-bearish line, then recovered to 89.01 (−0.1% w/w), so the trigger fired intraweek and reversed. PG (176.49) is near its 52-week high of 178.24; WMT 124.71, COST 1,051.81. Last week's bearish/weak read (benchmark XLP 89.14, check 22 Mar) stands. Next tests: Conagra (6 Jan) volumes and the FAO index (~8 Jan)."
+      ],
+      "sections": [
+        {
+          "theme": "AI & tech",
+          "region": "Global",
+          "headline": "Washington locked in chip curbs. Congress passed the export bill unanimously and Trump says he will sign it. SMH fell 4.7% to 448.65, and equipment makers fell 7–8%. NVDA held and ANT made a record.",
+          "what_happened": [
+            {
+              "text": "The Senate (20 Dec) and House (21 Dec, 331–0) passed the Export Controls Modernization Act of 2026. It requires Congress to be told 15 days before certain advanced-chip export licences are granted, requires anti-smuggling chip tracking, and presses Japan and the Netherlands to match US equipment curbs, including ASML immersion DUV.",
+              "source": "https://www.nationthailand.com/news/world/40074912"
+            },
+            {
+              "text": "On 24 Dec Trump told NBC he will sign it, though it \"can cause lots of problems.\" On 23 Dec the US and China extended their trade truce by six months, and the extension explicitly excludes export controls.",
+              "source": "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs-outside-deal.htm"
+            },
+            {
+              "text": "On 22 Dec chips sold off on the bill: Marvell −7.9%, AMD −7.3%, Nvidia −4.3%, Broadcom −3.9%, Micron about −4.8%. The FT reported China surveying its memory makers on how many key tools they hold.",
+              "source": "https://fourweekmba.com/ai-micron-stock-mu-falls-december-22/"
+            },
+            {
+              "text": "Applied Materials fell about 7% on 22 Dec as Congress sent the chip-equipment curbs to the President.",
+              "source": "https://247wallst.com/investing/2026/12/22/we-need-more-info-says-jim-cramer-applied-materials-just-slid-7-as-congress-sends-china-chip-equipment-curbs-to-trump/"
+            },
+            {
+              "text": "ANT fell 7.2% on 22 Dec (two-day −11%, closing at 137.85), then rose 10.9% on 23 Dec and hit a record US$160 on 24 Dec. The rebound was helped by the updated Claude Opus/Sonnet 5.6 releases, a Jefferies note that model performance improved without per-token price rises, and Nasdaq-100 inclusion on 21 Dec. More shares unlock in January.",
+              "source": "https://en.cryptonomist.ch/2026/12/24/anthropic-stock-rally/"
+            },
+            {
+              "text": "Spheron GPU index, December (provisional, one fixing on 11 Dec): H200 spot US$4.14/hr (on-demand US$6.77), H100 spot US$3.29, B200 spot US$7.04.",
+              "source": "https://www.spheron.network/gpu-price-index/monthly/2026-12/"
+            }
+          ],
+          "first_order": "The sell-off was in the parts of the chain that sell into China: equipment (AMAT, LRCX), memory (MU −5.7% w/w) and broad semis (SMH −4.7%). Nvidia (+0.4%) and Broadcom (+1.9%) shrugged it off because their China revenue is already mostly restricted. A curb that is law, not regulation, is harder for any future deal to reverse. That caps the \"China reopens\" upside for the whole group.",
+          "second_order": [
+            {
+              "sector": "Chip equipment (AMAT, LRCX, ASML)",
+              "effect": "The bill presses allies to match US tool curbs and China is auditing its tool base, so the risk is China tool orders pulled forward and then a cliff.",
+              "direction": "down"
+            },
+            {
+              "sector": "Memory (MU, SK hynix)",
+              "effect": "China's survey of memory-maker tools points to a possible domestic-capacity response. Memory took the hit even though it has no direct licence exposure.",
+              "direction": "down"
+            },
+            {
+              "sector": "SG electronics exports and data centres",
+              "effect": "The bill's anti-smuggling tracking lands after the Megaspeed (Singapore) smuggling probe. More compliance friction on SG transshipment of AI hardware could slow the electronics-led NODX growth (+149% in November).",
+              "direction": "down"
+            },
+            {
+              "sector": "AI model developers (ANT)",
+              "effect": "Cheaper per-token capability with stable GPU rental prices (H200 spot ~US$4.14) widens model makers' margins relative to chip sellers. ANT is decoupling from SMH.",
+              "direction": "up"
+            }
+          ],
+          "lean": "mixed",
+          "strength": "weak",
+          "evidence": [
+            "SMH −4.7% w/w to 448.65; intraday low 436.88 on 22 Dec, but no close below 440.",
+            "NVDA closed 141.83, well above 118.25; weekly high 145.93, below 150.",
+            "ANT closed 137.85 on 22 Dec, below the 140 test level, then a record close of 157.05.",
+            "H200 spot index US$4.14/hr, inside the 3.50–4.50 neutral zone.",
+            "The export bill passed 331–0 and Trump says he will sign. The US–China truce extension excludes export controls.",
+            "No new export-rule refund or cancellation was disclosed by CoreWeave, Nebius or Oracle this week."
+          ],
+          "consensus": [
+            "The market treats the bill as mostly priced for Nvidia, whose China sales were already curtailed, and as a fresh negative for equipment and memory.",
+            "Sell-side (e.g. Jefferies on ANT) argues model makers capture value as token prices hold flat while capability rises.",
+            "The holiday rally narrative (\"Santa rally\") carried QQQ to 680.84 despite the chip sell-off."
+          ],
+          "levels": [
+            {
+              "name": "VanEck Semiconductor ETF",
+              "ticker": "SMH",
+              "last": 448.65,
+              "support": 436.88,
+              "resistance": 473.93,
+              "low_52w": 359.9,
+              "high_52w": 671.83,
+              "your_band": null
+            },
+            {
+              "name": "Nvidia",
+              "ticker": "NVDA",
+              "last": 141.83,
+              "support": 133.61,
+              "resistance": 145.93,
+              "low_52w": 118.25,
+              "high_52w": 243.37,
+              "your_band": null
+            },
+            {
+              "name": "Broadcom",
+              "ticker": "AVGO",
+              "last": 398.38,
+              "support": 378.66,
+              "resistance": 403.0,
+              "low_52w": 278.0,
+              "high_52w": 495.0,
+              "your_band": null
+            },
+            {
+              "name": "Oracle",
+              "ticker": "ORCL",
+              "last": 120.04,
+              "support": 115.61,
+              "resistance": 126.0,
+              "low_52w": 92.27,
+              "high_52w": 250.25,
+              "your_band": null
+            },
+            {
+              "name": "Micron",
+              "ticker": "MU",
+              "last": 760.19,
+              "support": 747.85,
+              "resistance": 807.77,
+              "low_52w": 278.5,
+              "high_52w": 1255.0,
+              "your_band": null
+            },
+            {
+              "name": "Invesco QQQ",
+              "ticker": "QQQ",
+              "last": 680.84,
+              "support": 663.36,
+              "resistance": 683.49,
+              "low_52w": 555.6,
+              "high_52w": 762.9,
+              "your_band": null
+            },
+            {
+              "name": "Anthropic",
+              "ticker": "ANT",
+              "last": 157.05,
+              "support": 135.12,
+              "resistance": 161.87,
+              "low_52w": 73.85,
+              "high_52w": 161.87,
+              "your_band": null
+            },
+            {
+              "name": "H200 GPU spot (US$/hr, Spheron Dec provisional)",
+              "ticker": "H200-SPOT",
+              "last": 4.14,
+              "support": null,
+              "resistance": null,
+              "low_52w": null,
+              "high_52w": null,
+              "your_band": null
+            }
+          ],
+          "flip_if": "Last week's tests: the bearish trigger (SMH close below 440) was touched intraday (436.88) but did not close there. The new export-law risk landed as legislation rather than a company refund. Bullish (SMH > 500, NVDA > 150) did not fire. New test, toward bearish: SMH closes below 436.88 or MU below 738, the act is signed and Commerce tightens H200 licences before the 17 Feb deadline, or ANT closes below 135 into its January unlock. Toward bullish: SMH closes back above 473.93 with NVDA above 150, and the H200 spot index rises above US$4.50.",
+          "benchmark": {
+            "name": "VanEck Semiconductor ETF",
+            "ticker": "SMH",
+            "price_at_publish": 448.65
+          },
+          "check_on": "2027-03-29",
+          "result": null
+        },
+        {
+          "theme": "SG equities",
+          "region": "SG",
+          "headline": "Banks led a Santa rally. The STI rose 2.6% to 4,825.70, just above 4,822, which half-fires last week's \"ease to moderate\" test (DBS 61.13 is still short of 62). CICT closed 2.27, just above the top of Norman's band.",
+          "what_happened": [
+            {
+              "text": "On 21 Dec the STI rose 1.47% to 4,774.39 (breadth 392:163). DBS rose 2.2% to 60.61, UOB 1.5% to 34.00 and OCBC 1.3% to 24.66. The cited drivers were Wall Street's fourth straight gain and MAS's December economists' survey raising 2026 GDP growth to 6.0%.",
+              "source": "https://longbridge.com/news/309425042"
+            },
+            {
+              "text": "November core inflation jumped to 1.9% y/y (October 1.5%; consensus 1.7%), and headline rose to 2.3%. MAS says risks are tilted to the upside and core will strengthen in Q1 2027.",
+              "source": "https://www.mas.gov.sg/-/media/mas-media-library/news/consumer-price-developments/2026/consumer-price-developments-in-november-2026.pdf"
+            },
+            {
+              "text": "MOM Q3 final report: employment +25,100 (Q2 +11,400). Among AI-adopting firms, 16.1% reported cutting headcount, up from 6.2% in Q1.",
+              "source": "https://www.businesstoday.com.my/2026/12/21/singapores-labour-expands-in-q3-however-ai-adoption-shows-job-reduction/"
+            }
+          ],
+          "first_order": "Hot core CPI and a 6% growth upgrade raise the odds MAS tightens its SGD slope in January. Paired with a 10-year UST above 5%, that supports bank NIM expectations (the banks were the week's leaders) and keeps a ceiling on REIT valuations. The rally came on thin holiday volume (S$1.38bn turnover on 21 Dec).",
+          "second_order": [
+            {
+              "sector": "Banks (DBS, OCBC, UOB)",
+              "effect": "Higher-for-longer rates in both the US and SG ease last week's worry that deposit costs would eat NIM. DBS reclaiming 62 would confirm it.",
+              "direction": "up"
+            },
+            {
+              "sector": "S-REITs (CICT, CLAR, PLife)",
+              "effect": "A firmer SGD and higher SORA expectations from a hawkish MAS weigh on yield spreads. CICT is now above its band and PLife is near its 52-week high, so both have less valuation cushion.",
+              "direction": "down"
+            },
+            {
+              "sector": "SGX",
+              "effect": "Volatility and higher rates support treasury and derivatives income. S68 rose 2.0% to 20.45, below its 20.96 resistance.",
+              "direction": "up"
+            },
+            {
+              "sector": "Labour-sensitive consumer names",
+              "effect": "16% of AI adopters cutting headcount, plus retrenchments near a six-year high, softens discretionary demand even as aggregate employment grows.",
+              "direction": "down"
+            }
+          ],
+          "lean": "bearish",
+          "strength": "moderate",
+          "evidence": [
+            "STI 4,825.70 (+2.6% w/w): above 4,822 but below 4,909; 52-week range 4,621–5,828.",
+            "DBS 61.13, below 62 (weekly high 61.82); UOB 34.14, off its 33.05 low; OCBC 24.86.",
+            "CICT 2.27, held well above 2.16 and 0.02 above the top of Norman's 2.10–2.25 band.",
+            "Core CPI 1.9% vs 1.7% expected; MAS says risks are tilted to the upside.",
+            "MAS survey: 2026 GDP forecast raised to 6.0%.",
+            "ES3 4.915: above Norman's revised 4.40–4.70 band."
+          ],
+          "consensus": [
+            "Commentators frame the week as a seasonal \"Santa rally\" led by banks.",
+            "Economists broadly reiterated an MAS hold call after the CPI beat (Longbridge), so tightening is a minority view."
+          ],
+          "levels": [
+            {
+              "name": "Straits Times Index",
+              "ticker": "^STI",
+              "last": 4825.7,
+              "support": 4701.93,
+              "resistance": 4838.23,
+              "low_52w": 4621.0,
+              "high_52w": 5828.5,
+              "your_band": null
+            },
+            {
+              "name": "SPDR STI ETF",
+              "ticker": "ES3",
+              "last": 4.915,
+              "support": 4.862,
+              "resistance": 4.94,
+              "low_52w": 4.705,
+              "high_52w": 5.92,
+              "your_band": "4.40–4.70"
+            },
+            {
+              "name": "DBS",
+              "ticker": "D05",
+              "last": 61.13,
+              "support": 59.46,
+              "resistance": 62.92,
+              "low_52w": 53.5,
+              "high_52w": 79.05,
+              "your_band": "38–42"
+            },
+            {
+              "name": "OCBC",
+              "ticker": "O39",
+              "last": 24.86,
+              "support": 24.26,
+              "resistance": 25.14,
+              "low_52w": 19.66,
+              "high_52w": 32.57,
+              "your_band": "17.00–18.50"
+            },
+            {
+              "name": "UOB",
+              "ticker": "U11",
+              "last": 34.14,
+              "support": 33.52,
+              "resistance": 34.9,
+              "low_52w": 33.05,
+              "high_52w": 45.15,
+              "your_band": "31–33"
+            },
+            {
+              "name": "CapitaLand Integrated Commercial Trust",
+              "ticker": "C38U",
+              "last": 2.27,
+              "support": 2.21,
+              "resistance": 2.28,
+              "low_52w": 2.16,
+              "high_52w": 2.57,
+              "your_band": "2.10–2.25"
+            },
+            {
+              "name": "CapitaLand Ascendas REIT",
+              "ticker": "A17U",
+              "last": 2.15,
+              "support": 2.08,
+              "resistance": 2.15,
+              "low_52w": 2.03,
+              "high_52w": 2.92,
+              "your_band": "2.50–2.60"
+            },
+            {
+              "name": "Parkway Life REIT",
+              "ticker": "C2PU",
+              "last": 4.05,
+              "support": 3.96,
+              "resistance": 4.06,
+              "low_52w": 3.84,
+              "high_52w": 4.31,
+              "your_band": "3.70–3.90"
+            },
+            {
+              "name": "SGX",
+              "ticker": "S68",
+              "last": 20.45,
+              "support": 20.06,
+              "resistance": 20.96,
+              "low_52w": 16.96,
+              "high_52w": 25.69,
+              "your_band": "15.50–17.00"
+            }
+          ],
+          "flip_if": "Last week's \"ease back to bearish/moderate\" test half-fired: the STI closed above 4,822 (4,825.70), but DBS did not reclaim 62 (61.13). I eased strength to moderate on the STI close and bank breadth. None of the stronger-bearish triggers fired (4,674, DBS 58.90, CICT 2.16 all held). New test, back to mixed: the STI closes above 4,909 and DBS above 62.92. Back to strong bearish: the STI closes below 4,701.93 (this week's low) or DBS below 59.46. REIT check: CICT closing back inside 2.10–2.25 while the STI holds would show rate pressure on REITs specifically.",
+          "benchmark": {
+            "name": "SPDR STI ETF",
+            "ticker": "ES3",
+            "price_at_publish": 4.915
+          },
+          "check_on": "2027-03-29",
+          "result": null
+        },
+        {
+          "theme": "COE & cars",
+          "region": "SG",
+          "headline": "Cat B crashed 30.2% to S$90,001 on 23 Dec, its steepest fall since March 2013. Bid volume did not fall (1,138 bids vs 1,139), so bid prices did. LTA has pushed the Jan–Mar exercises back a week to prepare quota-premium system changes in H1 2027.",
+          "what_happened": [
+            {
+              "text": "23 Dec results: Cat A S$115,001 (−10.7%), Cat B S$90,001 (−30.2%), Cat C S$91,589, Cat D S$10,801, Cat E S$117,042 (−9.2%). Cat B drew 1,138 bids for a quota of 951 (1.20x, unchanged from 9 Dec). Cat E drew 524 for 305 (1.72x).",
+              "source": "https://littlebigreddot.com/coe-results-23-december-2026-cat-b-90001/"
+            },
+            {
+              "text": "Dealers blamed holiday travel and quiet showrooms, buyers pulled forward for the EEAI/VES savings, and absent fleet bidders. Kah Motor: without fleet bids Cat B \"would have been $1!\" Most expect a January rebound. December PQP: Cat B S$131,323, Cat A S$132,668.",
+              "source": "https://www.motorist.sg/article/6876/december-2026-coe-results-2nd-bidding-merry-christmas-became-even-merrier-when-car-coe-premiums-plunged-with-all-airbags-deployed-in-cat-b-which-crashed-by-30-to-90k"
+            },
+            {
+              "text": "LTA's 23 Dec circular moved the Jan–Mar 2027 exercises back a week: the first closes 13 Jan (was 6 Jan), right after the Motor Show (7–10 Jan), then 27 Jan, 11 Feb and 24 Feb. The reason given is preparation for changes to the quota premium system in H1 2027.",
+              "source": "https://www.motorist.sg/article/6894/the-coe-bidding-schedule-for-2027-jan-mar-has-been-changed-by-lta"
+            },
+            {
+              "text": "November private-transport CPI rose 8.9% y/y (October 6.7%) on faster car-price increases. That was before the 23 Dec drop.",
+              "source": "https://www.mas.gov.sg/-/media/mas-media-library/news/consumer-price-developments/2026/consumer-price-developments-in-november-2026.pdf"
+            }
+          ],
+          "first_order": "Cat B fell through the S$110K gate to S$90,001, about S$10K above the S$80K thesis level. But the bid count and ratio did not change. That says the same number of buyers bid far less aggressively (fleet absence, December lull), not that demand disappeared. A one-round drop in a holiday window, followed by a Motor Show week, is the classic setup for a partial rebound. Dealers cite November 2023, when a ~S$40K fall was followed by a >S$25K rise.",
+          "second_order": [
+            {
+              "sector": "SG CPI and MAS",
+              "effect": "COE prices feed private-transport CPI, which was +8.9% in November. A sustained Cat B drop would pull headline and core-adjacent inflation lower from Q1, reducing pressure on MAS to tighten.",
+              "direction": "down"
+            },
+            {
+              "sector": "Car dealers and distributors",
+              "effect": "Dealers had already met year-end targets and pushed orders into 2027. Lower COEs widen room for Motor Show promotions, but dealers may pocket the margin rather than cut list prices.",
+              "direction": "mixed"
+            },
+            {
+              "sector": "PHV fleets and car financing",
+              "effect": "Fleet bidders sat out this round. Their return in January (with easy financing) is the main upside risk to premiums. A lasting fleet pullback would hit the dealer-financing pipeline.",
+              "direction": "mixed"
+            },
+            {
+              "sector": "Norman's Model Y L deal rule",
+              "effect": "At S$90K Cat B, a total price ≥S$50K below the October S$274,834 depends on dealer pricing, not just the COE fall (the COE is down ~S$39K from 9 Dec).",
+              "direction": "mixed"
+            }
+          ],
+          "lean": "mixed",
+          "strength": "weak",
+          "evidence": [
+            "Cat B S$90,001, below last week's S$125,600 bearish threshold, but the bid ratio held at 1.20x (above the ~1.1x condition).",
+            "Cat B bids 1,138 vs 1,139; quota unchanged at 951.",
+            "Cat E fell less (−9.2%) with a 1.72x ratio, so Open-category demand is stronger than Cat B.",
+            "The first 2027 exercise moved to 11–13 Jan, after the Motor Show, under LTA's system-change prep for H1 2027.",
+            "December PQP Cat B S$131,323; the January PQP will still embed the earlier high rounds."
+          ],
+          "consensus": [
+            "Dealers broadly expect January premiums to bounce once buyers return after the holidays.",
+            "Commentary links the system-change prep to the proposed Cat A/B merger and feebate, but LTA has not confirmed the final design."
+          ],
+          "levels": [
+            {
+              "name": "COE Cat B premium (S$)",
+              "ticker": "COE-B",
+              "last": 90001,
+              "support": null,
+              "resistance": 128989,
+              "low_52w": 90001,
+              "high_52w": null,
+              "your_band": null
+            },
+            {
+              "name": "COE Cat A premium (S$)",
+              "ticker": "COE-A",
+              "last": 115001,
+              "support": null,
+              "resistance": 128790,
+              "low_52w": null,
+              "high_52w": null,
+              "your_band": null
+            },
+            {
+              "name": "COE Cat E premium (S$)",
+              "ticker": "COE-E",
+              "last": 117042,
+              "support": null,
+              "resistance": 128889,
+              "low_52w": null,
+              "high_52w": null,
+              "your_band": null
+            },
+            {
+              "name": "PQP Cat B, Dec 2026 (S$)",
+              "ticker": "PQP-B",
+              "last": 131323,
+              "support": null,
+              "resistance": null,
+              "low_52w": null,
+              "high_52w": null,
+              "your_band": null
+            }
+          ],
+          "flip_if": "Toward bearish for premiums (supports the S$80K thesis): the 13 Jan and 27 Jan exercises both print Cat B below S$95,000 with a bid ratio at or below 1.15x, or the Feb–Apr quota (late January) rises. Toward bullish: Cat B rebounds above S$110,000 in the 13 Jan round, or bids exceed ~1,250 (fleets return).",
+          "benchmark": {
+            "name": "COE Cat B premium (S$)",
+            "ticker": "COE-B",
+            "price_at_publish": 90001
+          },
+          "check_on": "2027-03-29",
+          "result": null
+        },
+        {
+          "theme": "Energy",
+          "region": "Global",
+          "headline": "Brent (Feb) spiked to 93.90 on more tanker and Saudi strikes, then gave it back when Trump said there was \"no immediate plan\" against Iran. It closed 90.52. Energy equities kept climbing: XLE +3.4% to 62.08, just shy of 62.91.",
+          "what_happened": [
+            {
+              "text": "Drones hit three tankers near Basra and a projectile hit a tanker off Sohar, Oman. The Houthis claimed strikes on Jizan port, the Uthmaniyah gas plant and Aramco sites in Riyadh. Saudi Arabia said the Jizan hit did not disrupt operations. Wednesday's Brent settlement fell US$3.25 after Trump's comments.",
+              "source": "https://engine.online/news/brent-futures-market-closed-today-heres-a-recap-of-what-drove-prices-this-week-8601"
+            },
+            {
+              "text": "Trump said on 22 Dec there was no immediate plan for new action against Iran.",
+              "source": "https://energyconnects.com/news/oil/2026/december/oil-declines-after-trump-says-no-immediate-plan-to-strike-iran"
+            },
+            {
+              "text": "EIA: US commercial crude stocks rose 0.83mb to 423.3mb in the week to 18 Dec.",
+              "source": "https://engine.online/news/brent-futures-market-closed-today-heres-a-recap-of-what-drove-prices-this-week-8601"
+            },
+            {
+              "text": "QatarEnergy extended its LNG force majeure through May 2027. Pakistan's 50kb/d Karachi refinery has been shut since an 18 Dec fire. Iran's new oil minister pledged to restore >80% of output halted by the US blockade within 48 hours if the blockade ends.",
+              "source": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html"
+            }
+          ],
+          "first_order": "Crude is trading headlines, not lost barrels: no confirmed flow loss and US stocks built. Equities, though, are pricing a durable risk premium. XOM (+3.8%) and Shell (+4.7%) outran crude, and XLE is at the top of its range. Qatar's force-majeure extension keeps LNG supply tight on paper even while Asian spot prices are weak on demand.",
+          "second_order": [
+            {
+              "sector": "Airlines (SIA)",
+              "effect": "Brent around US$90 keeps jet fuel elevated. SG November CPI shows airfares already driving services inflation (1.6% vs 1.1%), so fares are being passed through, which tests holiday travel demand.",
+              "direction": "down"
+            },
+            {
+              "sector": "Refiners and product markets",
+              "effect": "Saudi product-terminal attacks and the Karachi outage tighten Asian product supply at the margin, supporting Singapore refining cracks.",
+              "direction": "up"
+            },
+            {
+              "sector": "US bonds and inflation",
+              "effect": "Oil near US$90 feeds headline PCE (3.8%) and keeps the Fed's January hike in play.",
+              "direction": "down"
+            },
+            {
+              "sector": "Iran supply",
+              "effect": "A blockade deal would quickly return Iranian barrels (minister's \">80% within 48 hours\"), the biggest single downside risk to crude.",
+              "direction": "down"
+            }
+          ],
+          "lean": "mixed",
+          "strength": "weak",
+          "evidence": [
+            "Brent Feb closed 93.90 on 22 Dec, above 92.94, without a confirmed loss of flows, then 90.52 on 24 Dec.",
+            "XLE 62.08 (weekly high 62.22): still below 62.91.",
+            "EIA crude build of +0.83mb.",
+            "Saudi Arabia: no operational disruption at Jizan.",
+            "QatarEnergy force majeure extended to May 2027."
+          ],
+          "consensus": [
+            "Analysts (XS.com, Energy Aspects) say geopolitical rallies won't last unless attacks actually cut supply, while latent risks remain.",
+            "Oilprice.com: the US–Iran standoff \"feels as tense as the early days of the war\"; CTA short-covering added to the rally."
+          ],
+          "levels": [
+            {
+              "name": "Brent crude (ICE/NYM, Feb contract)",
+              "ticker": "BZG27",
+              "last": 90.52,
+              "support": 89.37,
+              "resistance": 94.2,
+              "low_52w": 59.42,
+              "high_52w": 110.4,
+              "your_band": null
+            },
+            {
+              "name": "WTI crude (Feb contract)",
+              "ticker": "CLG27",
+              "last": 80.63,
+              "support": 80.19,
+              "resistance": 85.08,
+              "low_52w": 55.89,
+              "high_52w": 100.7,
+              "your_band": null
+            },
+            {
+              "name": "Energy Select Sector SPDR",
+              "ticker": "XLE",
+              "last": 62.08,
+              "support": 59.68,
+              "resistance": 62.91,
+              "low_52w": 43.99,
+              "high_52w": 70.15,
+              "your_band": null
+            },
+            {
+              "name": "Exxon Mobil",
+              "ticker": "XOM",
+              "last": 160.16,
+              "support": 154.0,
+              "resistance": 166.0,
+              "low_52w": 118.3,
+              "high_52w": 188.5,
+              "your_band": null
+            },
+            {
+              "name": "Shell ADR",
+              "ticker": "SHEL",
+              "last": 98.05,
+              "support": 94.45,
+              "resistance": 100.1,
+              "low_52w": 68.62,
+              "high_52w": 109.37,
+              "your_band": null
+            }
+          ],
+          "flip_if": "Last week's bullish test did not complete: Brent closed above 92.94 (93.90 on 22 Dec) but with no confirmed loss of Gulf flows, and XLE peaked at 62.22, not above 62.91. Bearish triggers did not fire (Brent held 84.77, XLE held 58.82, no US–Iran talks confirmed). New test, toward bullish: XLE closes above 62.91 and Brent (front month) closes above 94.20 on a confirmed loss of export flows. Toward bearish: Brent closes below 89.37 and then 84.77, XLE closes below 59.68, or a blockade-easing deal with Iran is announced.",
+          "benchmark": {
+            "name": "Energy Select Sector SPDR",
+            "ticker": "XLE",
+            "price_at_publish": 62.08
+          },
+          "check_on": "2027-03-29",
+          "result": null
+        },
+        {
+          "theme": "Energy",
+          "region": "SG",
+          "headline": "Sembcorp extended its breakout to 6.45, a 20-day high but short of 6.60. Keppel climbed to 8.76. Asian LNG weakened further, so the SP Group Q1 tariff (due ~31 Dec) should get relief from gas, but oil-linked contracts pull the other way.",
+          "what_happened": [
+            {
+              "text": "JKM (Feb delivery) fell to the high US$20s/MMBtu on 18 Dec from the high US$23s a week earlier, on ample NE Asian inventories, more cargoes and a mild European winter. It bounced on 18 Dec as fewer ships transited Hormuz. TTF fell to US$22.5.",
+              "source": "https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-21-december-2026/"
+            },
+            {
+              "text": "November SG electricity & gas CPI rose 1.1% y/y (October 1.0%), as open-market electricity prices fell more slowly.",
+              "source": "https://www.mas.gov.sg/-/media/mas-media-library/news/consumer-price-developments/2026/consumer-price-developments-in-november-2026.pdf"
+            },
+            {
+              "text": "QatarEnergy extended LNG force majeure through May 2027, with only limited Qatari flows via Hormuz.",
+              "source": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html"
+            }
+          ],
+          "first_order": "Sembcorp's gas-to-power and LNG-licence positioning (the B.Grimm deal) benefits from cheap spot LNG and a tight-on-paper long-term supply market. Utilities' generation margins widen when spot gas falls faster than tariffs reset. Keppel's infrastructure-heavy mix rides the same theme.",
+          "second_order": [
+            {
+              "sector": "SP Group Q1 2027 tariff",
+              "effect": "Spot LNG relief vs oil-indexed contract gas (Brent ~US$90). The net print (~31 Dec) decides household and SME electricity bills for Jan–Mar.",
+              "direction": "mixed"
+            },
+            {
+              "sector": "Grocers and F&B (Sheng Siong, DFI)",
+              "effect": "DBS flagged electricity as a margin headwind for Sheng Siong. A flat-to-lower Q1 tariff would ease it, and a higher one would compound the RTS Link threat.",
+              "direction": "mixed"
+            },
+            {
+              "sector": "SG CPI",
+              "effect": "Electricity & gas inflation is still low (1.1%), so it is not yet the driver of the core CPI pickup.",
+              "direction": "mixed"
+            }
+          ],
+          "lean": "bullish",
+          "strength": "moderate",
+          "evidence": [
+            "Sembcorp 6.45 (+1.6% w/w), 20-day high; resistance 6.50, the 6.60 test level not reached.",
+            "Keppel 8.76 (+3.1%), well above 8.05.",
+            "JKM fell to the high US$20s (18 Dec), far below the US$31 bearish level.",
+            "Electricity & gas CPI 1.1% y/y in November."
+          ],
+          "consensus": [
+            "The market treats the Sembcorp/B.Grimm deal as a regional gas-to-power growth story.",
+            "The Q1 tariff is widely expected to reflect lower gas prices, but no forecast is verified."
+          ],
+          "levels": [
+            {
+              "name": "Sembcorp Industries",
+              "ticker": "U96",
+              "last": 6.45,
+              "support": 6.32,
+              "resistance": 6.5,
+              "low_52w": 5.22,
+              "high_52w": 7.2,
+              "your_band": null
+            },
+            {
+              "name": "Keppel",
+              "ticker": "BN4",
+              "last": 8.76,
+              "support": 8.51,
+              "resistance": 8.84,
+              "low_52w": 8.05,
+              "high_52w": 13.25,
+              "your_band": null
+            },
+            {
+              "name": "SP Group household tariff (c/kWh, Q4 2026)",
+              "ticker": "SP-TARIFF",
+              "last": 28.59,
+              "support": null,
+              "resistance": null,
+              "low_52w": null,
+              "high_52w": null,
+              "your_band": null
+            }
+          ],
+          "flip_if": "Last week's tests: neither fired. Sembcorp did not close above 6.60, and the \"back to mixed\" triggers (below 5.93, Keppel below 8.05, Q1 tariff above ~29.5) did not fire; the tariff isn't out yet. New test, toward strong bullish: Sembcorp closes above 6.60 or signs a data-centre PPA. Back to mixed: Sembcorp closes below 6.32 (this week's low) and then 5.93, or the Q1 2027 SP tariff prints above ~29.5 c/kWh.",
+          "benchmark": {
+            "name": "Sembcorp Industries",
+            "ticker": "U96",
+            "price_at_publish": 6.45
+          },
+          "check_on": "2027-03-29",
+          "result": null
+        },
+        {
+          "theme": "Staples",
+          "region": "SG",
+          "headline": "Sheng Siong stabilised at 2.09 (low 2.02), still below the 2.10 test. Food CPI rose to 2.4%, which fires one half of the \"toward mixed\" test. DFI bounced 3.9% to US$3.48.",
+          "what_happened": [
+            {
+              "text": "November food inflation was 2.4% y/y (October 2.3%), on non-cooked food and food services. MAS expects food prices to rise and imported cost pressures to stay firm.",
+              "source": "https://www.mas.gov.sg/-/media/mas-media-library/news/consumer-price-developments/2026/consumer-price-developments-in-november-2026.pdf"
+            },
+            {
+              "text": "On 21 Dec Wilmar slipped 0.4% to 2.82 in an otherwise broad bank-led rally.",
+              "source": "https://longbridge.com/news/309425042"
+            }
+          ],
+          "first_order": "Rising food CPI lifts grocers' nominal ticket sizes. But MAS's note that imported costs stay firm means suppliers are passing costs on to grocers too, so the margin outcome depends on pass-through. Sheng Siong held above 2.00 but hasn't reclaimed the 2.10 DBS target.",
+          "second_order": [
+            {
+              "sector": "Grocers (Sheng Siong, DFI)",
+              "effect": "Food inflation of 2.4% supports revenue. Electricity, merchant fees and cross-border shopping once the RTS Link opens remain DBS's cited headwinds.",
+              "direction": "mixed"
+            },
+            {
+              "sector": "Agri processors (Wilmar)",
+              "effect": "Firm food prices and palm oil's recent strength haven't lifted Wilmar off its 2.73 support zone, so the market isn't paying for the commodity tailwind.",
+              "direction": "mixed"
+            },
+            {
+              "sector": "Household budgets",
+              "effect": "Food plus private transport (+8.9%) inflation squeezes discretionary spending, and favours value grocers over premium formats.",
+              "direction": "mixed"
+            }
+          ],
+          "lean": "bearish",
+          "strength": "weak",
+          "evidence": [
+            "Sheng Siong 2.09: held above 2.00 (low 2.02), below 2.10.",
+            "Food CPI 2.4% y/y, above the 1.5% condition.",
+            "Wilmar 2.83, above 2.73.",
+            "DFI US$3.48 (+3.9%); ThaiBev 0.41, on its 0.40 floor."
+          ],
+          "consensus": [
+            "DBS cut Sheng Siong's target to 2.10 (from 2.70), and the sector view is a \"valuation reset\".",
+            "Premium grocers are seen holding up better long term amid overall retail softness."
+          ],
+          "levels": [
+            {
+              "name": "Sheng Siong",
+              "ticker": "OV8",
+              "last": 2.09,
+              "support": 2.02,
+              "resistance": 2.18,
+              "low_52w": 2.02,
+              "high_52w": 3.46,
+              "your_band": null
+            },
+            {
+              "name": "Wilmar International",
+              "ticker": "F34",
+              "last": 2.83,
+              "support": 2.73,
+              "resistance": 2.92,
+              "low_52w": 2.73,
+              "high_52w": 4.02,
+              "your_band": null
+            },
+            {
+              "name": "DFI Retail Group (USD)",
+              "ticker": "D01",
+              "last": 3.48,
+              "support": 3.29,
+              "resistance": 3.67,
+              "low_52w": 3.03,
+              "high_52w": 4.82,
+              "your_band": null
+            },
+            {
+              "name": "Thai Beverage",
+              "ticker": "Y92",
+              "last": 0.41,
+              "support": 0.4,
+              "resistance": 0.435,
+              "low_52w": 0.4,
+              "high_52w": 0.485,
+              "your_band": null
+            }
+          ],
+          "flip_if": "Last week's tests: strong bearish did not fire (Sheng Siong held 2.00, Wilmar held 2.73). \"Toward mixed\" half-fired: food inflation ≥1.5% (2.4%), but Sheng Siong did not close above 2.10, and November supermarket sales aren't out. I eased strength to weak. New test, toward mixed: Sheng Siong closes above 2.10 and November retail sales (early January) show positive supermarket sales. Back to moderate/strong bearish: Sheng Siong closes below 2.02 or Wilmar below 2.73.",
+          "benchmark": {
+            "name": "Sheng Siong",
+            "ticker": "OV8",
+            "price_at_publish": 2.09
+          },
+          "check_on": "2027-03-29",
+          "result": null
+        },
+        {
+          "theme": "Macro",
+          "region": "Global",
+          "headline": "The stronger-bearish trigger fired. The US 10-year closed above 5.01% (5.028%) and TLT closed below 79.80 (79.67) after core PCE hit 3.4%, its highest since November 2023. A 27 Jan Fed hike is ~83% priced. Stocks ignored it.",
+          "what_happened": [
+            {
+              "text": "November PCE: headline 3.8% y/y (forecast 3.7%), +0.1% m/m; core 3.4% y/y, +0.2% m/m (October +0.3%). CME FedWatch showed ~82.7% odds of a 25bp hike at the 27 Jan 2027 FOMC before the release.",
+              "source": "https://pandaforecast.com/financial-news/pce-report-november-inflation-january-rate-hike/"
+            },
+            {
+              "text": "The US and China extended their trade truce by six months on 23 Dec (excluding export controls).",
+              "source": "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs-outside-deal.htm"
+            }
+          ],
+          "first_order": "Long-duration bonds lost the 5% line: the 10-year closed above 5% on every day this week (high 5.042%). With core PCE at 3.4% and a January hike the base case, the bond market has no near-term catalyst to rally unless data weakens. Equities rallied regardless (S&P +1.8%, VIX 14.82), so the stock-bond split widened.",
+          "second_order": [
+            {
+              "sector": "US equities (valuation)",
+              "effect": "A 10-year above 5% with the S&P at 7,431 compresses the equity risk premium. VIX at 14.8 is pricing little of that.",
+              "direction": "down"
+            },
+            {
+              "sector": "USD and EM/SGD",
+              "effect": "DXY held ~106 (106.06) without breaking 106.65. A hawkish Fed keeps USD/SGD bid near 1.30.",
+              "direction": "mixed"
+            },
+            {
+              "sector": "Gold",
+              "effect": "Higher real yields weighed on gold: it fell 0.7% to 3,651.50, well below the 3,743.70 resistance.",
+              "direction": "down"
+            },
+            {
+              "sector": "REITs and utilities globally",
+              "effect": "Bond proxies reprice to a 5%+ risk-free rate, which carries over to S-REIT spreads.",
+              "direction": "down"
+            }
+          ],
+          "lean": "bearish",
+          "strength": "strong",
+          "evidence": [
+            "US10Y closed at 5.028% (24 Dec); every close this week was ≥5.00%.",
+            "TLT 79.67, below 79.80 (week low 79.60).",
+            "Core PCE 3.4% y/y, highest since November 2023; headline 3.8%, above forecast.",
+            "FedWatch ~83% for a January hike.",
+            "DXY 106.06: below 106.65, so the breakout is not confirmed."
+          ],
+          "consensus": [
+            "Economists see the Fed \"on track for 2027 rate hikes\"; some warn it could \"slow the economy unnecessarily\".",
+            "A March second hike is speculative chatter if inflation surprises again."
+          ],
+          "levels": [
+            {
+              "name": "US 10-year Treasury yield (%)",
+              "ticker": "US10Y",
+              "last": 5.028,
+              "support": 5.001,
+              "resistance": 5.097,
+              "low_52w": 3.956,
+              "high_52w": 5.364,
+              "your_band": null
+            },
+            {
+              "name": "iShares 20+ Year Treasury Bond ETF",
+              "ticker": "TLT",
+              "last": 79.67,
+              "support": 79.6,
+              "resistance": 80.1,
+              "low_52w": 76.43,
+              "high_52w": 90.86,
+              "your_band": null
+            },
+            {
+              "name": "S&P 500",
+              "ticker": "^GSPC",
+              "last": 7430.93,
+              "support": 7277.36,
+              "resistance": 7436.59,
+              "low_52w": 6317.0,
+              "high_52w": 7844.52,
+              "your_band": null
+            },
+            {
+              "name": "CBOE Volatility Index",
+              "ticker": "^VIX",
+              "last": 14.82,
+              "support": 14.69,
+              "resistance": 18.22,
+              "low_52w": 13.52,
+              "high_52w": 40.03,
+              "your_band": null
+            },
+            {
+              "name": "US Dollar Index",
+              "ticker": "DXY",
+              "last": 106.06,
+              "support": 105.97,
+              "resistance": 106.65,
+              "low_52w": 95.55,
+              "high_52w": 106.65,
+              "your_band": null
+            },
+            {
+              "name": "Gold futures (US$/oz)",
+              "ticker": "GC",
+              "last": 3651.5,
+              "support": 3581.6,
+              "resistance": 3743.7,
+              "low_52w": 3425.0,
+              "high_52w": 5586.0,
+              "your_band": null
+            }
+          ],
+          "flip_if": "Last week's stronger-bearish test fired (10-year above 5.01%, TLT below 79.80); back to mixed did not (no close below 4.84%). New test, back to moderate: the 10-year closes below 5.00%, then 4.84%, or December payrolls (early January) pull January hike odds below 60%. Even stronger: the 10-year closes above 5.10% toward 5.36% (52-week high), or TLT closes below 79.60.",
+          "benchmark": {
+            "name": "iShares 20+ Year Treasury Bond ETF",
+            "ticker": "TLT",
+            "price_at_publish": 79.67
+          },
+          "check_on": "2027-03-29",
+          "result": null
+        },
+        {
+          "theme": "Macro",
+          "region": "SG",
+          "headline": "Read flipped to mixed. Core CPI jumped to 1.9% (expected 1.7%), raising the odds of a hawkish MAS in January. But growth was revised up to 6.0%, employment rose 25,100 in Q3, and USD/SGD eased back to ~1.299.",
+          "what_happened": [
+            {
+              "text": "MAS Core 1.9% y/y in November (October 1.5%); headline 2.3%. 2026 core is seen averaging 1.7%, with 1.5–2.5% for 2027. Risks are tilted to the upside from energy, food and AI spillovers.",
+              "source": "https://www.mas.gov.sg/-/media/mas-media-library/news/consumer-price-developments/2026/consumer-price-developments-in-november-2026.pdf"
+            },
+            {
+              "text": "MAS's December economists' survey raised the 2026 GDP growth forecast to 6.0%.",
+              "source": "https://longbridge.com/news/309425042"
+            },
+            {
+              "text": "MOM Q3: total employment +25,100 (resident +4,100). Among AI-adopting firms (26.6% of firms), 19.9% reduced hiring and 16.1% reduced headcount.",
+              "source": "https://www.businesstoday.com.my/2026/12/21/singapores-labour-expands-in-q3-however-ai-adoption-shows-job-reduction/"
+            }
+          ],
+          "first_order": "Strong growth plus a core-inflation pickup gives MAS a reason to steepen the SGD NEER slope at its January review. That would mean a firmer SGD (USD/SGD already back to ~1.299 from 1.3041) and higher SORA. Good for the banks' NIM story and household purchasing power on imports; a drag on exporters' SGD earnings and REIT yield spreads. The labour data is two-sided: headline jobs are strong, but AI is visibly displacing roles.",
+          "second_order": [
+            {
+              "sector": "Exporters (electronics, NODX)",
+              "effect": "A steeper SGD slope reduces SGD-translated earnings just as the chip export law adds compliance friction.",
+              "direction": "down"
+            },
+            {
+              "sector": "Mortgage holders and property",
+              "effect": "Higher SORA expectations raise floating-rate mortgage costs, which matters for Norman's house down-payment timing.",
+              "direction": "down"
+            },
+            {
+              "sector": "Imported inflation (food, energy)",
+              "effect": "A firmer SGD dampens imported food and energy costs, partly offsetting MAS's upside-risk warning.",
+              "direction": "up"
+            },
+            {
+              "sector": "Car market",
+              "effect": "Private-transport CPI (+8.9%) should ease as December's COE crash feeds through, which would cool core-adjacent inflation in Q1.",
+              "direction": "down"
+            }
+          ],
+          "lean": "mixed",
+          "strength": "weak",
+          "evidence": [
+            "Core CPI 1.9% vs 1.7% expected; headline 2.3%.",
+            "USD/SGD ~1.2990 on 26 Dec: below 1.3041 (high) and at the 1.2990 test level; week range 1.2975–1.3029.",
+            "MAS survey 2026 GDP 6.0%; Q3 employment +25,100.",
+            "AI adopters: 16.1% reducing headcount (6.2% in Q1)."
+          ],
+          "consensus": [
+            "Economists reiterate an MAS hold call despite the core beat.",
+            "The \"AI job displacement\" narrative is building in SG media; the aggregate data still shows hiring."
+          ],
+          "levels": [
+            {
+              "name": "USD/SGD",
+              "ticker": "SGD=X",
+              "last": 1.299,
+              "support": 1.2975,
+              "resistance": 1.3041,
+              "low_52w": 1.2589,
+              "high_52w": 1.3048,
+              "your_band": null
+            },
+            {
+              "name": "SPDR STI ETF",
+              "ticker": "ES3",
+              "last": 4.915,
+              "support": 4.862,
+              "resistance": 4.94,
+              "low_52w": 4.705,
+              "high_52w": 5.92,
+              "your_band": "4.40–4.70"
+            }
+          ],
+          "flip_if": "Last week's tests: stronger bearish did not fire (core was above 1.5% but USD/SGD didn't close above 1.3041). Back to mixed technically failed on core (1.9% > 1.5%), but USD/SGD is at 1.2990 and the growth/jobs data changed the balance, so I am calling it mixed on the new evidence, not on that trigger. New test, back to bearish: December core CPI (~23 Jan) at or above 2.0% with MAS holding (inflation without policy response), or USD/SGD closes above 1.3048. Toward bullish: MAS steepens the slope in January and USD/SGD closes below 1.2900.",
+          "benchmark": {
+            "name": "SPDR STI ETF",
+            "ticker": "ES3",
+            "price_at_publish": 4.915
+          },
+          "check_on": "2027-03-29",
+          "result": null
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "summary": "Global tightening went synchronised this week. The ECB and BoJ hiked, the BoE nearly did, and hot US core PPI kept a January Fed hike ~84% priced. DXY broke out to 106.46 and USD/SGD crossed 1.30 (high 1.3041). That landed hardest on SG: banks led the STI to an 11-month low (4,687.85 on 17 Dec) because higher SORA is being eaten by deposit costs (UOB cut its NIM guide), while US tech rallied on Oracle's funding plan and Nvidia's rental support. Energy split in two: Brent rebuilt its war premium to US$90 on tanker attacks, while Asian LNG fell ~20% to ~US$21. That leaves the ~31 Dec SP tariff the swing factor for SG utilities, grocers and CPI. Defensives didn't shelter anyone: XLP broke support and Sheng Siong hit a new low.",
       "quiet": [
